@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>八丈島釣りダッシュボード</title>
+<style>
+:root{--bg:#0b2233;--card:#12344a;--ink:#eef6fb;--mut:#9fc3d8;--acc:#ffb84d;--acc2:#4dd0c4}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}
+header,main{max-width:920px;margin:auto;padding:16px}
+h1{font-size:1.5rem;margin:.2em 0}h2{font-size:1.15rem;border-left:4px solid var(--acc);padding-left:.5em;margin:1.2em 0 .5em}
+.card{background:var(--card);border-radius:12px;padding:14px;margin:10px 0}
+.mut{color:var(--mut);font-size:.9em}.acc{color:var(--acc);font-weight:700}
+button,select{background:#1b4a66;color:var(--ink);border:1px solid #2c6a8f;border-radius:8px;padding:6px 12px;margin:2px;cursor:pointer}
+button.on{background:var(--acc);color:#222;font-weight:700}
+canvas{width:100%;height:220px;background:#0e2c40;border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:.92em}th,td{border-bottom:1px solid #2c6a8f;padding:6px;text-align:left;vertical-align:top}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px}
+.bar{height:10px;background:#1b4a66;border-radius:5px;position:relative;margin:4px 0 10px}
+.bar i{position:absolute;top:0;bottom:0;background:var(--acc2);border-radius:5px}
+a{color:var(--acc2)}
+</style>
+</head>
+<body>
+<header>
+<h1>八丈島釣りダッシュボード</h1>
+<p class="mut">潮見・マズメ・風波・釣果・カゴ釣りの目安。<span id="gen"></span></p>
+</header>
+<main>
+<section class="card">
+<h2>潮見グラフ</h2>
+<div id="ports"></div>
+<label>日付 <select id="day"></select></label>
+<canvas id="chart" width="880" height="220"></canvas>
+<p id="tideinfo"></p>
+<p class="mut">底土・藍ヶ江は検潮所がないため神湊検潮所の推算値で代用しています。実際の満干潮時刻は数分程度ずれることがあります。</p>
+<p id="weather"></p>
+</section>
+
+<section class="card">
+<h2>狙い目</h2>
+<ul>
+<li><b>オキアジ</b>：朝夕マズメ（日の出・日の入りの前後1時間）が本命。潮が動く時間帯と重なるとなお良い。</li>
+<li><b>シマアジ</b>：夕マズメ〜夜を最優先。朝はオキアジ中心で、シマアジはおまけ程度に。</li>
+<li>大潮・中潮で潮が動く日は活性が上がりやすい。風裏の港を選ぶこと。</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>釣れている魚（陸っぱりのみ）</h2>
+<p class="mut" id="catchnote"></p>
+<div id="catch"></div>
+</section>
+
+<section class="card">
+<h2>カゴ釣りの釣り方</h2>
+<ul>
+<li>本命は<b>カゴ釣り1本針</b>。カゴサビキはムロアジ確保用と割り切る。</li>
+<li>距離は基本<b>30〜60m</b>、潮が沖を流れる時は60〜80m。飛ばしすぎるとコマセと付けエサの同調が崩れる。</li>
+<li>手順：①カゴにアミエビ＋オキアミ、針にオキアミ ②潮上へ投げて流れに乗せる ③なじんだら竿を軽くあおってコマセを出す ④約1分流してエサの残りを確認し手返し良く繰り返す ⑤ハリスは短めで付けエサをコマセの中に入れる。</li>
+<li>道具：磯竿約5m、<b>両軸受リール</b>（地元の人はほとんど両軸受リール）、道糸5〜8号、ハリスはシマアジ・オキアジなど引きの強い魚では5〜6号から、中通しウキ、遠投カゴ。</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>棚の目安（付けエサの深さ）</h2>
+<p>オキアジ：基本4〜6m、マズメは3〜5m</p><div class="bar"><i style="left:30%;width:30%"></i></div>
+<p>シマアジ：4〜5mから、反応がなければ6〜9mまで</p><div class="bar"><i style="left:40%;width:50%"></i></div>
+<table>
+<tr><th>港</th><th>水深の目安</th><th>棚の始め方</th></tr>
+<tr><td>神湊</td><td>8〜25m</td><td>5〜7mから、9m前後まで探る</td></tr>
+<tr><td>底土</td><td>5〜20m</td><td>5〜6mから、9mまで。夕マズメは浅めに戻す</td></tr>
+<tr><td>藍ヶ江</td><td>情報に幅あり</td><td>浅め4〜5mから様子を見る</td></tr>
+<tr><td>八重根</td><td>岸壁際10〜14m</td><td>竿一本（約5m）まで。深いと根に潜られる</td></tr>
+</table>
+<p class="mut">調整は50cm〜1m刻み。付けエサが残って戻るなら深く、取られるなら浅く。</p>
+</section>
+
+<section class="card">
+<h2>釣り場ガイド</h2>
+<div class="grid">
+<div><h3>神湊港</h3><p>島北東部。軍艦堤防は潮通し抜群で大型実績多数だが高さ5〜6m、立入禁止表示あり。港内側タンク下は荒天でも比較的穏やか。カゴでシマアジ・オキアジ。</p></div>
+<div><h3>底土港</h3><p>島東側、定期船の港。シマアジの狙い目。堤防先端・潮通しの良い場所。船の発着と作業車両を優先し、立入表示に従う。</p></div>
+<div><h3>藍ヶ江港</h3><p>島南東部。ふかせ・泳がせの実績あり（ヒレナガカンパチ等）。風裏になる風向きで候補に。</p></div>
+<div><h3>八重根港</h3><p>島西側。シマアジカゴ釣りの実績港。海底が複雑で根掛かり・根潜りに注意。波が高い日は釣りをしない。</p></div>
+</div>
+<p class="mut">いずれも漁港・港湾施設です。現地の看板・ロープ・区画表示と島内釣具店の案内が最終判断です。ライフジャケット着用。</p>
+</section>
+
+<footer class="mut">
+<p>データ出典：気象庁 潮位表 / Open-Meteo（天気・波）。予報は変わります。出発前に最新情報を確認してください。</p>
+</footer>
+</main>
+<script>
+const PORTS={kaminato:"神湊",sokodo:"底土",aigae:"藍ヶ江",yaene:"八重根"};
+let DATA=null,port="kaminato",dayIdx=0;
+const $=id=>document.getElementById(id);
+function fmtEv(ev){return ev&&ev.length?ev.map(e=>e.time+(e.level_cm!=null?"（"+e.level_cm+"cm）":"")).join("、"):"—"}
+function draw(){
+  const day=DATA.days[dayIdx],t=day.tide[port];
+  document.querySelectorAll("#ports button").forEach(b=>b.classList.toggle("on",b.dataset.p===port));
+  $("tideinfo").innerHTML=t?`<b>${PORTS[port]}</b> 満潮 ${fmtEv(t.high)} ／ 干潮 ${fmtEv(t.low)}`:"潮汐データなし";
+  const w=day.weather;
+  $("weather").innerHTML=w?`日の出 ${w.sunrise}／日の入り ${w.sunset}（マズメはその前後1時間）・最高${w.temp_max}℃ 最低${w.temp_min}℃・降水確率${w.precip_prob}%・最大風速${w.wind_max_ms}m/s・波高最大${day.wave_max_m??"予報範囲外"}${day.wave_max_m!=null?"m":""}`:"天気データなし";
+  const c=$("chart"),x=c.getContext("2d");x.clearRect(0,0,c.width,c.height);
+  if(!t||!t.hourly_cm)return;
+  const v=t.hourly_cm.filter(n=>n!=null),mn=Math.min(...v)-10,mx=Math.max(...v)+10;
+  const px=h=>40+h/23*(c.width-60),py=n=>c.height-30-(n-mn)/(mx-mn)*(c.height-60);
+  x.strokeStyle="#2c6a8f";x.fillStyle="#9fc3d8";x.font="12px sans-serif";
+  for(let h=0;h<=24;h+=3){x.beginPath();x.moveTo(px(h),10);x.lineTo(px(h),c.height-30);x.stroke();x.fillText(h+"時",px(h)-10,c.height-12)}
+  // マズメ帯
+  if(w){const sr=parseInt(w.sunrise)+parseInt(w.sunrise.slice(3))/60,ss=parseInt(w.sunset)+parseInt(w.sunset.slice(3))/60;
+    x.fillStyle="rgba(255,184,77,.18)";x.fillRect(px(sr-1),10,px(sr+1)-px(sr-1),c.height-40);x.fillRect(px(ss-1),10,px(ss+1)-px(ss-1),c.height-40);}
+  x.strokeStyle="#4dd0c4";x.lineWidth=2.5;x.beginPath();
+  t.hourly_cm.forEach((n,h)=>{if(n==null)return;h===0?x.moveTo(px(h),py(n)):x.lineTo(px(h),py(n))});x.stroke();
+}
+async function init(){
+  DATA=await(await fetch("data.json")).json();
+  $("gen").textContent="更新："+DATA.generated_at.replace("T"," ").slice(0,16)+(DATA.stale?"（一部取得失敗・前回値）":"");
+  $("ports").innerHTML=Object.entries(PORTS).map(([k,v])=>`<button data-p="${k}">${v}</button>`).join("");
+  document.querySelectorAll("#ports button").forEach(b=>b.onclick=()=>{port=b.dataset.p;draw()});
+  $("day").innerHTML=DATA.days.map((d,i)=>`<option value="${i}">${d.date}</option>`).join("");
+  $("day").onchange=e=>{dayIdx=+e.target.value;draw()};
+  draw();
+  const cj=await(await fetch("catch.json")).json();
+  $("catchnote").textContent="最終更新 "+cj.updated_at+"（手動更新・船釣り除外）";
+  $("catch").innerHTML="<table><tr><th>日付</th><th>魚</th><th>釣り方・場所</th><th>出典</th></tr>"+
+    cj.reports.map(r=>`<tr><td>${r.date}</td><td>${r.fish.join("・")}</td><td>${r.method}／${r.place}</td><td>${r.source_url?`<a href="${r.source_url}">${r.source}</a>`:r.source}</td></tr>`).join("")+"</table>";
+}
+init();
+</script>
+</body>
+</html>
