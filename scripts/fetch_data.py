@@ -95,7 +95,7 @@ def fetch_weather():
     url = (
         f"https://api.open-meteo.com/v1/forecast?latitude={LAT}&longitude={LON}"
         "&daily=sunrise,sunset,temperature_2m_max,temperature_2m_min,precipitation_probability_max,"
-        "weather_code,wind_speed_10m_max,wind_direction_10m_dominant"
+        "weather_code,wind_speed_10m_max,wind_gusts_10m_max,wind_direction_10m_dominant"
         f"&forecast_days={DAYS}&timezone=Asia%2FTokyo"
     )
     d = json.loads(fetch(url))["daily"]
@@ -107,6 +107,7 @@ def fetch_weather():
             "precip_prob": d["precipitation_probability_max"][i],
             "weather_code": d["weather_code"][i],
             "wind_max_ms": round(d["wind_speed_10m_max"][i] / 3.6, 1) if d["wind_speed_10m_max"][i] is not None else None,
+            "wind_gust_ms": round(d["wind_gusts_10m_max"][i] / 3.6, 1) if d.get("wind_gusts_10m_max") and d["wind_gusts_10m_max"][i] is not None else None,
             "wind_dir_deg": d["wind_direction_10m_dominant"][i],
         }
     return out

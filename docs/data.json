@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T20:53:16+09:00",
+ "generated_at": "2026-12-31T10:40:34+09:00",
  "stale": false,
  "errors": [],
  "sources": {
@@ -9,214 +9,6 @@
   "catch": "catch.json（手動更新）"
  },
  "days": [
-  {
-   "date": "2026-12-30",
-   "tide": {
-    "kaminato": {
-     "hourly_cm": [
-      59,
-      42,
-      30,
-      26,
-      31,
-      43,
-      60,
-      78,
-      93,
-      102,
-      103,
-      98,
-      88,
-      74,
-      62,
-      54,
-      51,
-      53,
-      60,
-      68,
-      77,
-      83,
-      84,
-      80
-     ],
-     "high": [
-      {
-       "time": "09:44",
-       "level_cm": 104
-      },
-      {
-       "time": "21:47",
-       "level_cm": 84
-      }
-     ],
-     "low": [
-      {
-       "time": "02:57",
-       "level_cm": 26
-      },
-      {
-       "time": "16:05",
-       "level_cm": 51
-      }
-     ]
-    },
-    "sokodo": {
-     "hourly_cm": [
-      59,
-      42,
-      30,
-      26,
-      31,
-      43,
-      60,
-      78,
-      93,
-      102,
-      103,
-      98,
-      88,
-      74,
-      62,
-      54,
-      51,
-      53,
-      60,
-      68,
-      77,
-      83,
-      84,
-      80
-     ],
-     "high": [
-      {
-       "time": "09:44",
-       "level_cm": 104
-      },
-      {
-       "time": "21:47",
-       "level_cm": 84
-      }
-     ],
-     "low": [
-      {
-       "time": "02:57",
-       "level_cm": 26
-      },
-      {
-       "time": "16:05",
-       "level_cm": 51
-      }
-     ]
-    },
-    "aigae": {
-     "hourly_cm": [
-      59,
-      42,
-      30,
-      26,
-      31,
-      43,
-      60,
-      78,
-      93,
-      102,
-      103,
-      98,
-      88,
-      74,
-      62,
-      54,
-      51,
-      53,
-      60,
-      68,
-      77,
-      83,
-      84,
-      80
-     ],
-     "high": [
-      {
-       "time": "09:44",
-       "level_cm": 104
-      },
-      {
-       "time": "21:47",
-       "level_cm": 84
-      }
-     ],
-     "low": [
-      {
-       "time": "02:57",
-       "level_cm": 26
-      },
-      {
-       "time": "16:05",
-       "level_cm": 51
-      }
-     ]
-    },
-    "yaene": {
-     "hourly_cm": [
-      76,
-      58,
-      43,
-      35,
-      34,
-      43,
-      59,
-      79,
-      98,
-      111,
-      117,
-      115,
-      106,
-      93,
-      80,
-      71,
-      66,
-      67,
-      72,
-      81,
-      90,
-      96,
-      98,
-      94
-     ],
-     "high": [
-      {
-       "time": "10:13",
-       "level_cm": 118
-      },
-      {
-       "time": "21:49",
-       "level_cm": 98
-      }
-     ],
-     "low": [
-      {
-       "time": "03:33",
-       "level_cm": 33
-      },
-      {
-       "time": "16:23",
-       "level_cm": 65
-      }
-     ]
-    }
-   },
-   "weather": {
-    "sunrise": "06:43",
-    "sunset": "16:42",
-    "temp_max": 13.2,
-    "temp_min": 11.4,
-    "precip_prob": 2,
-    "weather_code": 2,
-    "wind_max_ms": 10.7,
-    "wind_dir_deg": 301
-   },
-   "wave_max_m": 3.1
-  },
   {
    "date": "2026-12-31",
    "tide": {
@@ -416,14 +208,15 @@
    "weather": {
     "sunrise": "06:43",
     "sunset": "16:43",
-    "temp_max": 18.7,
-    "temp_min": 13.2,
+    "temp_max": 21.0,
+    "temp_min": 13.4,
     "precip_prob": 100,
     "weather_code": 63,
-    "wind_max_ms": 8.4,
-    "wind_dir_deg": 182
+    "wind_max_ms": 10.5,
+    "wind_gust_ms": 23.7,
+    "wind_dir_deg": 179
    },
-   "wave_max_m": 2.26
+   "wave_max_m": 2.08
   },
   {
    "date": "2027-01-01",
@@ -608,14 +401,15 @@
    "weather": {
     "sunrise": "06:43",
     "sunset": "16:44",
-    "temp_max": 21.6,
-    "temp_min": 8.7,
+    "temp_max": 21.5,
+    "temp_min": 8.9,
     "precip_prob": 100,
-    "weather_code": 63,
-    "wind_max_ms": 13.1,
-    "wind_dir_deg": 277
+    "weather_code": 55,
+    "wind_max_ms": 13.2,
+    "wind_gust_ms": 29.5,
+    "wind_dir_deg": 285
    },
-   "wave_max_m": 5.18
+   "wave_max_m": 5.42
   },
   {
    "date": "2027-01-02",
@@ -816,14 +610,15 @@
    "weather": {
     "sunrise": "06:43",
     "sunset": "16:44",
-    "temp_max": 13.2,
+    "temp_max": 11.9,
     "temp_min": 8.7,
-    "precip_prob": 76,
-    "weather_code": 51,
-    "wind_max_ms": 18.4,
-    "wind_dir_deg": 282
+    "precip_prob": 54,
+    "weather_code": 2,
+    "wind_max_ms": 11.0,
+    "wind_gust_ms": 25.4,
+    "wind_dir_deg": 281
    },
-   "wave_max_m": 4.78
+   "wave_max_m": 4.72
   },
   {
    "date": "2027-01-03",
@@ -1025,13 +820,14 @@
     "sunrise": "06:44",
     "sunset": "16:45",
     "temp_max": 12.7,
-    "temp_min": 10.9,
-    "precip_prob": 64,
+    "temp_min": 11.3,
+    "precip_prob": 70,
     "weather_code": 51,
-    "wind_max_ms": 17.9,
-    "wind_dir_deg": 288
+    "wind_max_ms": 17.1,
+    "wind_gust_ms": 24.7,
+    "wind_dir_deg": 291
    },
-   "wave_max_m": 3.86
+   "wave_max_m": 4.06
   },
   {
    "date": "2027-01-04",
@@ -1232,14 +1028,15 @@
    "weather": {
     "sunrise": "06:44",
     "sunset": "16:46",
-    "temp_max": 13.9,
-    "temp_min": 11.0,
-    "precip_prob": 33,
+    "temp_max": 13.8,
+    "temp_min": 11.1,
+    "precip_prob": 25,
     "weather_code": 51,
     "wind_max_ms": 13.2,
-    "wind_dir_deg": 286
+    "wind_gust_ms": 19.2,
+    "wind_dir_deg": 290
    },
-   "wave_max_m": 2.48
+   "wave_max_m": 2.5
   },
   {
    "date": "2027-01-05",
@@ -1440,14 +1237,15 @@
    "weather": {
     "sunrise": "06:44",
     "sunset": "16:47",
-    "temp_max": 14.0,
-    "temp_min": 11.5,
-    "precip_prob": 42,
+    "temp_max": 13.4,
+    "temp_min": 12.4,
+    "precip_prob": 47,
     "weather_code": 51,
-    "wind_max_ms": 12.8,
-    "wind_dir_deg": 291
+    "wind_max_ms": 12.3,
+    "wind_gust_ms": 17.0,
+    "wind_dir_deg": 289
    },
-   "wave_max_m": 2.32
+   "wave_max_m": 2.4
   },
   {
    "date": "2027-01-06",
@@ -1648,14 +1446,15 @@
    "weather": {
     "sunrise": "06:44",
     "sunset": "16:48",
-    "temp_max": 13.0,
-    "temp_min": 10.7,
-    "precip_prob": 31,
+    "temp_max": 13.1,
+    "temp_min": 11.3,
+    "precip_prob": 59,
     "weather_code": 51,
-    "wind_max_ms": 13.8,
-    "wind_dir_deg": 287
+    "wind_max_ms": 14.5,
+    "wind_gust_ms": 19.7,
+    "wind_dir_deg": 283
    },
-   "wave_max_m": 2.18
+   "wave_max_m": 2.32
   },
   {
    "date": "2027-01-07",
@@ -1857,13 +1656,14 @@
     "sunrise": "06:44",
     "sunset": "16:48",
     "temp_max": 12.2,
-    "temp_min": 9.0,
-    "precip_prob": 39,
+    "temp_min": 9.9,
+    "precip_prob": 53,
     "weather_code": 51,
-    "wind_max_ms": 15.2,
-    "wind_dir_deg": 292
+    "wind_max_ms": 14.6,
+    "wind_gust_ms": 20.6,
+    "wind_dir_deg": 296
    },
-   "wave_max_m": 2.7
+   "wave_max_m": 2.6
   },
   {
    "date": "2027-01-08",
@@ -2060,14 +1860,15 @@
    "weather": {
     "sunrise": "06:44",
     "sunset": "16:49",
-    "temp_max": 13.5,
-    "temp_min": 10.0,
-    "precip_prob": 39,
+    "temp_max": 12.7,
+    "temp_min": 9.8,
+    "precip_prob": 37,
     "weather_code": 51,
-    "wind_max_ms": 10.3,
-    "wind_dir_deg": 285
+    "wind_max_ms": 8.9,
+    "wind_gust_ms": 17.1,
+    "wind_dir_deg": 314
    },
-   "wave_max_m": null
+   "wave_max_m": 2.0
   },
   {
    "date": "2027-01-09",
@@ -2256,12 +2057,13 @@
    "weather": {
     "sunrise": "06:44",
     "sunset": "16:50",
-    "temp_max": 14.1,
-    "temp_min": 12.3,
-    "precip_prob": 28,
-    "weather_code": 3,
-    "wind_max_ms": 8.1,
-    "wind_dir_deg": 296
+    "temp_max": 14.0,
+    "temp_min": 11.7,
+    "precip_prob": 36,
+    "weather_code": 51,
+    "wind_max_ms": 12.7,
+    "wind_gust_ms": 17.6,
+    "wind_dir_deg": 294
    },
    "wave_max_m": null
   },
@@ -2464,12 +2266,13 @@
    "weather": {
     "sunrise": "06:44",
     "sunset": "16:51",
-    "temp_max": 16.7,
-    "temp_min": 13.4,
-    "precip_prob": 19,
-    "weather_code": 2,
-    "wind_max_ms": 6.4,
-    "wind_dir_deg": 280
+    "temp_max": 15.3,
+    "temp_min": 12.7,
+    "precip_prob": 20,
+    "weather_code": 51,
+    "wind_max_ms": 11.1,
+    "wind_gust_ms": 17.1,
+    "wind_dir_deg": 296
    },
    "wave_max_m": null
   },
@@ -2672,12 +2475,13 @@
    "weather": {
     "sunrise": "06:44",
     "sunset": "16:52",
-    "temp_max": 19.3,
-    "temp_min": 15.2,
-    "precip_prob": 43,
-    "weather_code": 80,
-    "wind_max_ms": 12.2,
-    "wind_dir_deg": 244
+    "temp_max": 18.5,
+    "temp_min": 14.1,
+    "precip_prob": 36,
+    "weather_code": 53,
+    "wind_max_ms": 14.6,
+    "wind_gust_ms": 20.9,
+    "wind_dir_deg": 262
    },
    "wave_max_m": null
   },
@@ -2881,11 +2685,12 @@
     "sunrise": "06:44",
     "sunset": "16:53",
     "temp_max": 18.4,
-    "temp_min": 14.0,
-    "precip_prob": 43,
-    "weather_code": 2,
-    "wind_max_ms": 13.9,
-    "wind_dir_deg": 288
+    "temp_min": 13.1,
+    "precip_prob": 41,
+    "weather_code": 53,
+    "wind_max_ms": 14.4,
+    "wind_gust_ms": 20.9,
+    "wind_dir_deg": 297
    },
    "wave_max_m": null
   },
@@ -3088,12 +2893,13 @@
    "weather": {
     "sunrise": "06:44",
     "sunset": "16:54",
-    "temp_max": 15.7,
-    "temp_min": 13.6,
-    "precip_prob": 27,
-    "weather_code": 3,
-    "wind_max_ms": 11.6,
-    "wind_dir_deg": 290
+    "temp_max": 17.3,
+    "temp_min": 13.2,
+    "precip_prob": 38,
+    "weather_code": 1,
+    "wind_max_ms": 7.5,
+    "wind_gust_ms": 14.0,
+    "wind_dir_deg": 273
    },
    "wave_max_m": null
   },
@@ -3296,12 +3102,222 @@
    "weather": {
     "sunrise": "06:44",
     "sunset": "16:55",
-    "temp_max": 15.3,
-    "temp_min": 10.3,
-    "precip_prob": 39,
+    "temp_max": 20.3,
+    "temp_min": 7.8,
+    "precip_prob": 38,
     "weather_code": 53,
-    "wind_max_ms": 19.6,
-    "wind_dir_deg": 290
+    "wind_max_ms": 18.3,
+    "wind_gust_ms": 22.7,
+    "wind_dir_deg": 235
+   },
+   "wave_max_m": null
+  },
+  {
+   "date": "2027-01-15",
+   "tide": {
+    "kaminato": {
+     "hourly_cm": [
+      63,
+      50,
+      41,
+      40,
+      46,
+      58,
+      73,
+      89,
+      101,
+      107,
+      105,
+      96,
+      82,
+      66,
+      52,
+      43,
+      40,
+      43,
+      51,
+      63,
+      74,
+      81,
+      84,
+      82
+     ],
+     "high": [
+      {
+       "time": "09:13",
+       "level_cm": 107
+      },
+      {
+       "time": "22:00",
+       "level_cm": 84
+      }
+     ],
+     "low": [
+      {
+       "time": "02:42",
+       "level_cm": 40
+      },
+      {
+       "time": "15:58",
+       "level_cm": 40
+      }
+     ]
+    },
+    "sokodo": {
+     "hourly_cm": [
+      63,
+      50,
+      41,
+      40,
+      46,
+      58,
+      73,
+      89,
+      101,
+      107,
+      105,
+      96,
+      82,
+      66,
+      52,
+      43,
+      40,
+      43,
+      51,
+      63,
+      74,
+      81,
+      84,
+      82
+     ],
+     "high": [
+      {
+       "time": "09:13",
+       "level_cm": 107
+      },
+      {
+       "time": "22:00",
+       "level_cm": 84
+      }
+     ],
+     "low": [
+      {
+       "time": "02:42",
+       "level_cm": 40
+      },
+      {
+       "time": "15:58",
+       "level_cm": 40
+      }
+     ]
+    },
+    "aigae": {
+     "hourly_cm": [
+      63,
+      50,
+      41,
+      40,
+      46,
+      58,
+      73,
+      89,
+      101,
+      107,
+      105,
+      96,
+      82,
+      66,
+      52,
+      43,
+      40,
+      43,
+      51,
+      63,
+      74,
+      81,
+      84,
+      82
+     ],
+     "high": [
+      {
+       "time": "09:13",
+       "level_cm": 107
+      },
+      {
+       "time": "22:00",
+       "level_cm": 84
+      }
+     ],
+     "low": [
+      {
+       "time": "02:42",
+       "level_cm": 40
+      },
+      {
+       "time": "15:58",
+       "level_cm": 40
+      }
+     ]
+    },
+    "yaene": {
+     "hourly_cm": [
+      71,
+      56,
+      45,
+      41,
+      45,
+      56,
+      72,
+      90,
+      104,
+      113,
+      113,
+      106,
+      93,
+      77,
+      62,
+      51,
+      46,
+      48,
+      55,
+      67,
+      78,
+      87,
+      91,
+      89
+     ],
+     "high": [
+      {
+       "time": "09:35",
+       "level_cm": 114
+      },
+      {
+       "time": "22:08",
+       "level_cm": 91
+      }
+     ],
+     "low": [
+      {
+       "time": "03:02",
+       "level_cm": 41
+      },
+      {
+       "time": "16:15",
+       "level_cm": 46
+      }
+     ]
+    }
+   },
+   "weather": {
+    "sunrise": "06:44",
+    "sunset": "16:56",
+    "temp_max": 7.8,
+    "temp_min": 6.1,
+    "precip_prob": 45,
+    "weather_code": 85,
+    "wind_max_ms": 20.2,
+    "wind_gust_ms": 22.6,
+    "wind_dir_deg": 317
    },
    "wave_max_m": null
   }
