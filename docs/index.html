@@ -256,7 +256,7 @@ function fmtEv(ev){return ev&&ev.length?ev.map(e=>e.time+"（"+e.level_cm+"cm）
 function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 
 function chartSVG(day,t){
-  const W=680,H=250,L=8,R=8,T=34,B=30;
+  const W=680,H=375,L=8,R=8,T=40,B=34;
   const v=t.hourly_cm,vals=v.filter(n=>n!=null);
   const mn=Math.min(...vals)-12,mx=Math.max(...vals)+12;
   const px=h=>L+h/24*(W-L-R), py=n=>T+(mx-n)/(mx-mn)*(H-T-B);
