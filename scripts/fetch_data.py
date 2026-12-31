@@ -152,6 +152,38 @@ def fetch_waves():
     return out
 
 
+def write_icons():
+    """ホーム画面用アイコン（八丈島シルエット）をPNGで生成する。標準ライブラリのみ。"""
+    import struct, zlib
+    pts=[(0.38,0.08),(0.52,0.10),(0.60,0.20),(0.58,0.32),(0.64,0.42),(0.78,0.44),(0.90,0.55),(0.92,0.70),(0.82,0.84),(0.66,0.90),(0.52,0.84),(0.46,0.70),(0.38,0.58),(0.26,0.50),(0.14,0.42),(0.12,0.26),(0.22,0.13)]
+    def inside(x,y):
+        c=False; j=len(pts)-1
+        for i in range(len(pts)):
+            xi,yi=pts[i]; xj,yj=pts[j]
+            if ((yi>y)!=(yj>y)) and (x < (xj-xi)*(y-yi)/(yj-yi)+xi): c=not c
+            j=i
+        return c
+    for size in (512,192):
+        rows=[]
+        for yy in range(size):
+            row=bytearray([0])
+            for xx in range(size):
+                x,y=(xx+0.5)/size,(yy+0.5)/size
+                col=(7,24,43)
+                if inside(x,y): col=(47,224,200)
+                for cx,cy in ((0.36,0.28),(0.70,0.66)):
+                    d=((x-cx)**2+(y-cy)**2)**0.5
+                    if d<0.08: col=(7,24,43)
+                    if d<0.03: col=(255,138,61)
+                row+=bytes(col)
+            rows.append(bytes(row))
+        def chunk(t,data):
+            c=struct.pack(">I",len(data))+t+data
+            return c+struct.pack(">I",zlib.crc32(t+data)&0xffffffff)
+        png=b"\x89PNG\r\n\x1a\n"+chunk(b"IHDR",struct.pack(">IIBBBBB",size,size,8,2,0,0,0))+chunk(b"IDAT",zlib.compress(b"".join(rows)))+chunk(b"IEND",b"")
+        (ROOT/"docs"/f"icon-{size}.png").write_bytes(png)
+
+
 def main():
     now = datetime.now(JST)
     start = now.date()
@@ -209,6 +241,7 @@ def main():
         "days": days,
     }
     OUT.parent.mkdir(parents=True, exist_ok=True)
+    write_icons()
     OUT.write_text(json.dumps(data, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"wrote {OUT} days={len(days)} stale={data['stale']} errors={errors}")
     return 0
