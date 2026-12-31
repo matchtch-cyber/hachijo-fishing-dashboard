@@ -1,1 +1,230 @@
-{"note":"釣果は自動取得が難しいため手動更新。陸っぱり（堤防・岸壁・磯）のみ。船釣りは含めない。新しい報告は先頭に追加し、出典URLと確認日を必ず入れる。","reports":[{"date":"2026-12-29","fish":["オキアジ","マツカサ","キントキ"],"method":"堤防","place":"神湊","source":"釣果検索で確認（2026-12-30）","source_url":""},{"date":"2026-12-23","fish":["フエダイ","アカハタ"],"method":"陸っぱり","place":"八丈島","source":"X 神港つり具八丈島 @kaminato_（投稿URL未確認）","source_url":""},{"date":"2026-12-05","fish":["シマアジ"],"method":"カゴ釣り","place":"八丈島堤防","source":"動画報告（2026-12-29確認）","source_url":""},{"date":"2026-11-24","fish":["オキアジ","ムロアジ","スマ"],"method":"堤防カゴ釣り","place":"八丈島","source":"神港つり具 釣果報告","source_url":""}],"updated_at":"2026-12-30"}
+{
+ "note": "釣果は公開情報（X・釣具店・動画等）を確認して更新。陸っぱり（堤防・岸壁・磯）のみ。船釣りは含めない。新しい報告は先頭に追加し、出典URLと確認日を必ず入れる。推測URLは入れない。",
+ "updated_at": "2026-12-30 20:30",
+ "checked_at": "2026-12-30T11:30:00.000Z",
+ "reports": [
+  {
+   "date": "2026-12-29",
+   "date_note": "",
+   "fish": [
+    "オキアジ",
+    "マツカサ",
+    "キントキ"
+   ],
+   "method": "夜釣り",
+   "place": "神湊",
+   "note": "「神湊では、オキアジ、マツカサ、キントキが釣れます」との投稿",
+   "source": "藍ヶ江水産（Instagram）",
+   "source_url": "https://www.instagram.com/p/DhhTsS0kqAR/"
+  },
+  {
+   "date": "2026-12-25",
+   "date_note": "動画公開ごろ・翌日分",
+   "fish": [
+    "オキアジ"
+   ],
+   "method": "棒ウキフカセ釣り",
+   "place": "神湊漁港・軍艦堤防",
+   "note": "エサ取りが多い中、良型オキアジ",
+   "source": "YouTube「八丈島藍ヶ江、スズメダイ泳がせ釣りでカンパチ」",
+   "source_url": "https://www.youtube.com/watch?v=YSjvhFim-jg"
+  },
+  {
+   "date": "2026-12-24",
+   "date_note": "動画公開ごろ",
+   "fish": [
+    "ヒレナガカンパチ"
+   ],
+   "method": "泳がせ釣り（スズメダイ）",
+   "place": "藍ヶ江",
+   "note": "フカセのコマセに寄ったスズメダイをエサに泳がせてヒット",
+   "source": "YouTube「八丈島藍ヶ江、スズメダイ泳がせ釣りでカンパチ」",
+   "source_url": "https://www.youtube.com/watch?v=YSjvhFim-jg"
+  },
+  {
+   "date": "2026-12-23",
+   "date_note": "X投稿日",
+   "fish": [
+    "フエダイ",
+    "アカハタ"
+   ],
+   "method": "堤防フカセ釣り",
+   "place": "堤防",
+   "note": "京都からのお客さんが堤防フカセで良型フエダイ筆頭に釣果",
+   "source": "X 神港つり具八丈島（魚速釣果検索経由で確認）",
+   "source_url": "https://plus.uosoku.com/usersfav?id=1446048"
+  },
+  {
+   "date": "2026-12-22",
+   "date_note": "",
+   "fish": [
+    "メジナ"
+   ],
+   "method": "フカセ釣り",
+   "place": "藍ヶ江",
+   "note": "北東強風で風裏の藍ヶ江に入り、フカセでメジナ（神港つり具の投稿）",
+   "source": "魚速報 八丈島の釣り場情報",
+   "source_url": "https://uosoku.com/home/kanto/tokyo/hachijojima/"
+  },
+  {
+   "date": "2026-12-10",
+   "date_note": "動画公開ごろ",
+   "fish": [
+    "オキアジ"
+   ],
+   "method": "遠投カゴ釣り",
+   "place": "神湊漁港",
+   "note": "数年ぶりにオキアジの群れが入り、2時間で11匹",
+   "source": "YouTube「漁港内で遠投カゴ釣り、オキアジを島寿司にする」",
+   "source_url": "https://www.youtube.com/watch?v=XjRcVvC_iJE"
+  },
+  {
+   "date": "2026-12-05",
+   "date_note": "",
+   "fish": [
+    "シマアジ"
+   ],
+   "method": "カゴ釣り",
+   "place": "八丈島（陸っぱり）",
+   "note": "堤防カゴ釣りのシマアジはこの報告以降、新しい公開報告を確認できていない",
+   "source": "魚速釣果検索（情報元：ミツキン YouTube）",
+   "source_url": "https://plus.uosoku.com/search?fn=%E3%82%B7%E3%83%9E%E3%82%A2%E3%82%B8&lo=%E5%85%AB%E4%B8%88%E5%B3%B6&er=12.0"
+  },
+  {
+   "date": "2026-11-24",
+   "date_note": "X投稿日",
+   "fish": [
+    "オキアジ",
+    "ムロアジ",
+    "スマ"
+   ],
+   "method": "カゴ釣り・泳がせ釣り",
+   "place": "堤防",
+   "note": "地元の釣り人の午前の釣果",
+   "source": "X 神港つり具八丈島（魚速釣果検索経由で確認）",
+   "source_url": "https://plus.uosoku.com/search?me=%E6%B3%B3%E3%81%8C%E3%81%9B%E9%87%A3%E3%82%8A&lo=%E5%A0%A4%E9%98%B2&er=12.0"
+  },
+  {
+   "date": "2026-11-16",
+   "date_note": "X投稿日",
+   "fish": [
+    "カマス"
+   ],
+   "method": "堤防釣り",
+   "place": "堤防",
+   "note": "釣ったカマスをホテルで刺身にしてもらったとの投稿",
+   "source": "X もけ（魚速釣果検索経由で確認）",
+   "source_url": "https://plus.uosoku.com/search?mt=11&lo=%E5%A0%A4%E9%98%B2&er=12.0"
+  },
+  {
+   "date": "2026-11-04",
+   "date_note": "X投稿日",
+   "fish": [
+    "ムロアジ"
+   ],
+   "method": "サビキ釣り・カゴ釣り",
+   "place": "堤防",
+   "note": "サビキ・カゴ釣りセット購入で堤防へ、ムロアジ",
+   "source": "X 神港つり具八丈島（魚速釣果検索経由で確認）",
+   "source_url": "https://plus.uosoku.com/usersfav?id=1423667"
+  },
+  {
+   "date": "2026-11-03",
+   "date_note": "X投稿日",
+   "fish": [
+    "ツムブリ"
+   ],
+   "method": "メタルジグ",
+   "place": "堤防",
+   "note": "今朝のルアーマン釣果、ツムブリ80cm前後・スマなど",
+   "source": "X 神港つり具八丈島（魚速釣果検索経由で確認）",
+   "source_url": "https://plus.uosoku.com/search?mt=11&lo=%E5%A0%A4%E9%98%B2&er=12.0"
+  },
+  {
+   "date": "2026-10-20",
+   "date_note": "動画公開日・釣行は夏",
+   "fish": [
+    "シマアジ",
+    "青物"
+   ],
+   "method": "カゴ釣り",
+   "place": "八丈島（陸っぱり）",
+   "note": "夏の釣行記。素人カゴ釣りでシマアジ・青物が連発",
+   "source": "魚速釣果検索（情報元：MOCOs Fishing CH YouTube）",
+   "source_url": "https://plus.uosoku.com/usersfav?id=1418578"
+  },
+  {
+   "date": "2026-10-18",
+   "date_note": "X投稿日",
+   "fish": [
+    "ムロアジ"
+   ],
+   "method": "サビキ釣り",
+   "place": "堤防",
+   "note": "レンタルサビキングにてムロアジ大漁",
+   "source": "X 神港つり具八丈島（魚速釣果検索経由で確認）",
+   "source_url": "https://plus.uosoku.com/search?er=12.0&me=%E3%82%B5%E3%83%93%E3%82%AD%E9%87%A3%E3%82%8A"
+  },
+  {
+   "date": "2026-09-24",
+   "date_note": "X投稿日",
+   "fish": [
+    "カンパチ"
+   ],
+   "method": "カゴ釣り",
+   "place": "堤防",
+   "note": "レンタルカゴ釣りセット＆サビキでカンパチ",
+   "source": "X 神港つり具八丈島（魚速釣果検索経由で確認）",
+   "source_url": "https://plus.uosoku.com/search?fn=%E3%82%AB%E3%83%B3%E3%83%91%E3%83%81&er=12.0&mt=09"
+  },
+  {
+   "date": "2026-09-17",
+   "date_note": "X投稿日",
+   "fish": [
+    "カンパチ"
+   ],
+   "method": "カゴ釣り",
+   "place": "八重根堤防",
+   "note": "八丈島釣り旅2日目午前、八重根堤防でカンパチ",
+   "source": "X MOCO氏（魚速釣果検索経由で確認）",
+   "source_url": "https://plus.uosoku.com/search?fn=%E3%82%AB%E3%83%B3%E3%83%91%E3%83%81&er=12.0&mt=09"
+  },
+  {
+   "date": "2026-09-16",
+   "date_note": "X投稿日",
+   "fish": [
+    "カンパチ",
+    "ムロアジ"
+   ],
+   "method": "カゴ釣り・サビキ釣り",
+   "place": "堤防",
+   "note": "カゴ釣りレンタルのお客様がカンパチ",
+   "source": "X 神港つり具八丈島（魚速釣果検索経由で確認）",
+   "source_url": "https://plus.uosoku.com/search?fn=%E3%82%AB%E3%83%B3%E3%83%91%E3%83%81&er=12.0&mt=09"
+  },
+  {
+   "date": "2026-09-11",
+   "date_note": "X投稿日",
+   "fish": [
+    "ムロアジ"
+   ],
+   "method": "サビキ釣り",
+   "place": "堤防",
+   "note": "レンタルサビキング、開始5分で入れ食い状態",
+   "source": "X 神港つり具八丈島（魚速釣果検索経由で確認）",
+   "source_url": "https://plus.uosoku.com/search?fn=%E3%83%A0%E3%83%AD%E3%82%A2%E3%82%B8&mt=09"
+  },
+  {
+   "date": "2026-09-07",
+   "date_note": "X投稿日",
+   "fish": [
+    "ムロアジ"
+   ],
+   "method": "サビキ釣り",
+   "place": "堤防",
+   "note": "レンタルサビキングでムロアジ大漁",
+   "source": "X 神港つり具八丈島（魚速釣果検索経由で確認）",
+   "source_url": "https://plus.uosoku.com/search?fn=%E3%83%A0%E3%83%AD%E3%82%A2%E3%82%B8&mt=09"
+  }
+ ]
+}

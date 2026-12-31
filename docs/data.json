@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T10:40:34+09:00",
+ "generated_at": "2026-12-31T10:49:29+09:00",
  "stale": false,
  "errors": [],
  "sources": {
@@ -214,9 +214,230 @@
     "weather_code": 63,
     "wind_max_ms": 10.5,
     "wind_gust_ms": 23.7,
-    "wind_dir_deg": 179
+    "wind_dir_deg": 179,
+    "hourly": [
+     {
+      "hour": 0,
+      "temp": 13.4,
+      "precip_prob": 0.0,
+      "weather_code": 3,
+      "wind_ms": 3.36,
+      "wind_dir_deg": 217.0,
+      "gust_ms": 8.11
+     },
+     {
+      "hour": 1,
+      "temp": 13.5,
+      "precip_prob": 0.0,
+      "weather_code": 1,
+      "wind_ms": 3.89,
+      "wind_dir_deg": 235.0,
+      "gust_ms": 8.31
+     },
+     {
+      "hour": 2,
+      "temp": 13.5,
+      "precip_prob": 0.0,
+      "weather_code": 2,
+      "wind_ms": 4.42,
+      "wind_dir_deg": 242.0,
+      "gust_ms": 9.69
+     },
+     {
+      "hour": 3,
+      "temp": 13.6,
+      "precip_prob": 2.0,
+      "weather_code": 3,
+      "wind_ms": 4.83,
+      "wind_dir_deg": 243.0,
+      "gust_ms": 10.11
+     },
+     {
+      "hour": 4,
+      "temp": 13.6,
+      "precip_prob": 12.0,
+      "weather_code": 2,
+      "wind_ms": 3.89,
+      "wind_dir_deg": 244.0,
+      "gust_ms": 12.0
+     },
+     {
+      "hour": 5,
+      "temp": 13.6,
+      "precip_prob": 25.0,
+      "weather_code": 2,
+      "wind_ms": 3.78,
+      "wind_dir_deg": 258.0,
+      "gust_ms": 10.31
+     },
+     {
+      "hour": 6,
+      "temp": 13.5,
+      "precip_prob": 33.0,
+      "weather_code": 2,
+      "wind_ms": 3.19,
+      "wind_dir_deg": 270.0,
+      "gust_ms": 9.11
+     },
+     {
+      "hour": 7,
+      "temp": 13.5,
+      "precip_prob": 28.0,
+      "weather_code": 2,
+      "wind_ms": 2.89,
+      "wind_dir_deg": 272.0,
+      "gust_ms": 8.0
+     },
+     {
+      "hour": 8,
+      "temp": 13.6,
+      "precip_prob": 17.0,
+      "weather_code": 1,
+      "wind_ms": 1.97,
+      "wind_dir_deg": 255.0,
+      "gust_ms": 7.11
+     },
+     {
+      "hour": 9,
+      "temp": 13.9,
+      "precip_prob": 12.0,
+      "weather_code": 2,
+      "wind_ms": 1.5,
+      "wind_dir_deg": 222.0,
+      "gust_ms": 6.61
+     },
+     {
+      "hour": 10,
+      "temp": 14.4,
+      "precip_prob": 18.0,
+      "weather_code": 2,
+      "wind_ms": 3.36,
+      "wind_dir_deg": 210.0,
+      "gust_ms": 8.11
+     },
+     {
+      "hour": 11,
+      "temp": 14.6,
+      "precip_prob": 30.0,
+      "weather_code": 3,
+      "wind_ms": 3.64,
+      "wind_dir_deg": 188.0,
+      "gust_ms": 10.5
+     },
+     {
+      "hour": 12,
+      "temp": 14.7,
+      "precip_prob": 45.0,
+      "weather_code": 3,
+      "wind_ms": 4.06,
+      "wind_dir_deg": 196.0,
+      "gust_ms": 10.61
+     },
+     {
+      "hour": 13,
+      "temp": 14.4,
+      "precip_prob": 64.0,
+      "weather_code": 51,
+      "wind_ms": 4.03,
+      "wind_dir_deg": 186.0,
+      "gust_ms": 11.0
+     },
+     {
+      "hour": 14,
+      "temp": 14.5,
+      "precip_prob": 85.0,
+      "weather_code": 51,
+      "wind_ms": 4.61,
+      "wind_dir_deg": 180.0,
+      "gust_ms": 11.0
+     },
+     {
+      "hour": 15,
+      "temp": 14.6,
+      "precip_prob": 100.0,
+      "weather_code": 55,
+      "wind_ms": 4.5,
+      "wind_dir_deg": 168.0,
+      "gust_ms": 12.81
+     },
+     {
+      "hour": 16,
+      "temp": 14.7,
+      "precip_prob": 100.0,
+      "weather_code": 63,
+      "wind_ms": 5.39,
+      "wind_dir_deg": 145.0,
+      "gust_ms": 13.81
+     },
+     {
+      "hour": 17,
+      "temp": 15.1,
+      "precip_prob": 100.0,
+      "weather_code": 61,
+      "wind_ms": 6.08,
+      "wind_dir_deg": 131.0,
+      "gust_ms": 13.81
+     },
+     {
+      "hour": 18,
+      "temp": 15.7,
+      "precip_prob": 100.0,
+      "weather_code": 61,
+      "wind_ms": 6.44,
+      "wind_dir_deg": 138.0,
+      "gust_ms": 14.61
+     },
+     {
+      "hour": 19,
+      "temp": 16.1,
+      "precip_prob": 100.0,
+      "weather_code": 63,
+      "wind_ms": 7.64,
+      "wind_dir_deg": 134.0,
+      "gust_ms": 15.31
+     },
+     {
+      "hour": 20,
+      "temp": 16.1,
+      "precip_prob": 100.0,
+      "weather_code": 63,
+      "wind_ms": 7.11,
+      "wind_dir_deg": 114.0,
+      "gust_ms": 14.89
+     },
+     {
+      "hour": 21,
+      "temp": 16.7,
+      "precip_prob": 100.0,
+      "weather_code": 63,
+      "wind_ms": 9.47,
+      "wind_dir_deg": 128.0,
+      "gust_ms": 15.39
+     },
+     {
+      "hour": 22,
+      "temp": 18.3,
+      "precip_prob": 100.0,
+      "weather_code": 63,
+      "wind_ms": 10.5,
+      "wind_dir_deg": 155.0,
+      "gust_ms": 20.39
+     },
+     {
+      "hour": 23,
+      "temp": 20.7,
+      "precip_prob": 100.0,
+      "weather_code": 55,
+      "wind_ms": 10.39,
+      "wind_dir_deg": 191.0,
+      "gust_ms": 23.69
+     }
+    ]
    },
-   "wave_max_m": 2.08
+   "wave_max_m": 2.08,
+   "wave_dir_deg": 88,
+   "wave_period_s": 8.35,
+   "sea_temp_c": 22.6
   },
   {
    "date": "2027-01-01",
@@ -407,9 +628,230 @@
     "weather_code": 55,
     "wind_max_ms": 13.2,
     "wind_gust_ms": 29.5,
-    "wind_dir_deg": 285
+    "wind_dir_deg": 285,
+    "hourly": [
+     {
+      "hour": 0,
+      "temp": 20.9,
+      "precip_prob": 100.0,
+      "weather_code": 51,
+      "wind_ms": 11.67,
+      "wind_dir_deg": 219.0,
+      "gust_ms": 17.69
+     },
+     {
+      "hour": 1,
+      "temp": 21.2,
+      "precip_prob": 82.0,
+      "weather_code": 2,
+      "wind_ms": 9.11,
+      "wind_dir_deg": 244.0,
+      "gust_ms": 26.61
+     },
+     {
+      "hour": 2,
+      "temp": 17.0,
+      "precip_prob": 58.0,
+      "weather_code": 3,
+      "wind_ms": 12.56,
+      "wind_dir_deg": 329.0,
+      "gust_ms": 22.81
+     },
+     {
+      "hour": 3,
+      "temp": 16.7,
+      "precip_prob": 43.0,
+      "weather_code": 2,
+      "wind_ms": 10.0,
+      "wind_dir_deg": 319.0,
+      "gust_ms": 22.5
+     },
+     {
+      "hour": 4,
+      "temp": 15.8,
+      "precip_prob": 46.0,
+      "weather_code": 3,
+      "wind_ms": 9.06,
+      "wind_dir_deg": 303.0,
+      "gust_ms": 20.39
+     },
+     {
+      "hour": 5,
+      "temp": 16.6,
+      "precip_prob": 59.0,
+      "weather_code": 2,
+      "wind_ms": 7.86,
+      "wind_dir_deg": 292.0,
+      "gust_ms": 19.81
+     },
+     {
+      "hour": 6,
+      "temp": 15.5,
+      "precip_prob": 67.0,
+      "weather_code": 1,
+      "wind_ms": 9.53,
+      "wind_dir_deg": 285.0,
+      "gust_ms": 19.0
+     },
+     {
+      "hour": 7,
+      "temp": 15.1,
+      "precip_prob": 64.0,
+      "weather_code": 1,
+      "wind_ms": 9.47,
+      "wind_dir_deg": 283.0,
+      "gust_ms": 19.11
+     },
+     {
+      "hour": 8,
+      "temp": 15.4,
+      "precip_prob": 57.0,
+      "weather_code": 1,
+      "wind_ms": 9.22,
+      "wind_dir_deg": 285.0,
+      "gust_ms": 20.69
+     },
+     {
+      "hour": 9,
+      "temp": 16.1,
+      "precip_prob": 55.0,
+      "weather_code": 2,
+      "wind_ms": 9.61,
+      "wind_dir_deg": 272.0,
+      "gust_ms": 21.81
+     },
+     {
+      "hour": 10,
+      "temp": 16.1,
+      "precip_prob": 66.0,
+      "weather_code": 3,
+      "wind_ms": 9.86,
+      "wind_dir_deg": 276.0,
+      "gust_ms": 21.81
+     },
+     {
+      "hour": 11,
+      "temp": 14.7,
+      "precip_prob": 82.0,
+      "weather_code": 53,
+      "wind_ms": 9.69,
+      "wind_dir_deg": 271.0,
+      "gust_ms": 21.61
+     },
+     {
+      "hour": 12,
+      "temp": 14.3,
+      "precip_prob": 94.0,
+      "weather_code": 51,
+      "wind_ms": 10.11,
+      "wind_dir_deg": 278.0,
+      "gust_ms": 25.61
+     },
+     {
+      "hour": 13,
+      "temp": 14.1,
+      "precip_prob": 100.0,
+      "weather_code": 53,
+      "wind_ms": 10.03,
+      "wind_dir_deg": 275.0,
+      "gust_ms": 28.0
+     },
+     {
+      "hour": 14,
+      "temp": 13.2,
+      "precip_prob": 100.0,
+      "weather_code": 55,
+      "wind_ms": 11.69,
+      "wind_dir_deg": 283.0,
+      "gust_ms": 29.11
+     },
+     {
+      "hour": 15,
+      "temp": 12.0,
+      "precip_prob": 96.0,
+      "weather_code": 51,
+      "wind_ms": 11.83,
+      "wind_dir_deg": 289.0,
+      "gust_ms": 29.5
+     },
+     {
+      "hour": 16,
+      "temp": 11.3,
+      "precip_prob": 72.0,
+      "weather_code": 51,
+      "wind_ms": 13.17,
+      "wind_dir_deg": 287.0,
+      "gust_ms": 28.5
+     },
+     {
+      "hour": 17,
+      "temp": 10.4,
+      "precip_prob": 40.0,
+      "weather_code": 1,
+      "wind_ms": 12.14,
+      "wind_dir_deg": 285.0,
+      "gust_ms": 27.0
+     },
+     {
+      "hour": 18,
+      "temp": 9.8,
+      "precip_prob": 18.0,
+      "weather_code": 2,
+      "wind_ms": 11.14,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 26.61
+     },
+     {
+      "hour": 19,
+      "temp": 9.6,
+      "precip_prob": 19.0,
+      "weather_code": 2,
+      "wind_ms": 10.83,
+      "wind_dir_deg": 293.0,
+      "gust_ms": 27.5
+     },
+     {
+      "hour": 20,
+      "temp": 9.4,
+      "precip_prob": 31.0,
+      "weather_code": 2,
+      "wind_ms": 10.61,
+      "wind_dir_deg": 293.0,
+      "gust_ms": 27.5
+     },
+     {
+      "hour": 21,
+      "temp": 9.2,
+      "precip_prob": 39.0,
+      "weather_code": 2,
+      "wind_ms": 10.28,
+      "wind_dir_deg": 292.0,
+      "gust_ms": 25.69
+     },
+     {
+      "hour": 22,
+      "temp": 9.0,
+      "precip_prob": 37.0,
+      "weather_code": 2,
+      "wind_ms": 10.56,
+      "wind_dir_deg": 290.0,
+      "gust_ms": 24.39
+     },
+     {
+      "hour": 23,
+      "temp": 8.9,
+      "precip_prob": 31.0,
+      "weather_code": 2,
+      "wind_ms": 10.44,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 23.89
+     }
+    ]
    },
-   "wave_max_m": 5.42
+   "wave_max_m": 5.42,
+   "wave_dir_deg": 249,
+   "wave_period_s": 9.2,
+   "sea_temp_c": 22.6
   },
   {
    "date": "2027-01-02",
@@ -616,9 +1058,230 @@
     "weather_code": 2,
     "wind_max_ms": 11.0,
     "wind_gust_ms": 25.4,
-    "wind_dir_deg": 281
+    "wind_dir_deg": 281,
+    "hourly": [
+     {
+      "hour": 0,
+      "temp": 8.9,
+      "precip_prob": 27.0,
+      "weather_code": 2,
+      "wind_ms": 10.28,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 23.19
+     },
+     {
+      "hour": 1,
+      "temp": 8.9,
+      "precip_prob": 27.0,
+      "weather_code": 2,
+      "wind_ms": 10.11,
+      "wind_dir_deg": 287.0,
+      "gust_ms": 22.31
+     },
+     {
+      "hour": 2,
+      "temp": 8.7,
+      "precip_prob": 29.0,
+      "weather_code": 2,
+      "wind_ms": 10.25,
+      "wind_dir_deg": 287.0,
+      "gust_ms": 22.81
+     },
+     {
+      "hour": 3,
+      "temp": 8.9,
+      "precip_prob": 31.0,
+      "weather_code": 2,
+      "wind_ms": 10.03,
+      "wind_dir_deg": 284.0,
+      "gust_ms": 23.0
+     },
+     {
+      "hour": 4,
+      "temp": 9.1,
+      "precip_prob": 32.0,
+      "weather_code": 2,
+      "wind_ms": 9.5,
+      "wind_dir_deg": 282.0,
+      "gust_ms": 23.0
+     },
+     {
+      "hour": 5,
+      "temp": 9.2,
+      "precip_prob": 33.0,
+      "weather_code": 2,
+      "wind_ms": 9.53,
+      "wind_dir_deg": 280.0,
+      "gust_ms": 22.5
+     },
+     {
+      "hour": 6,
+      "temp": 9.1,
+      "precip_prob": 33.0,
+      "weather_code": 2,
+      "wind_ms": 9.67,
+      "wind_dir_deg": 281.0,
+      "gust_ms": 21.81
+     },
+     {
+      "hour": 7,
+      "temp": 9.1,
+      "precip_prob": 33.0,
+      "weather_code": 2,
+      "wind_ms": 9.75,
+      "wind_dir_deg": 280.0,
+      "gust_ms": 20.39
+     },
+     {
+      "hour": 8,
+      "temp": 9.2,
+      "precip_prob": 33.0,
+      "weather_code": 2,
+      "wind_ms": 9.92,
+      "wind_dir_deg": 279.0,
+      "gust_ms": 20.61
+     },
+     {
+      "hour": 9,
+      "temp": 9.4,
+      "precip_prob": 33.0,
+      "weather_code": 2,
+      "wind_ms": 10.14,
+      "wind_dir_deg": 276.0,
+      "gust_ms": 21.69
+     },
+     {
+      "hour": 10,
+      "temp": 9.6,
+      "precip_prob": 32.0,
+      "weather_code": 2,
+      "wind_ms": 10.56,
+      "wind_dir_deg": 275.0,
+      "gust_ms": 22.5
+     },
+     {
+      "hour": 11,
+      "temp": 9.7,
+      "precip_prob": 30.0,
+      "weather_code": 2,
+      "wind_ms": 10.75,
+      "wind_dir_deg": 276.0,
+      "gust_ms": 23.5
+     },
+     {
+      "hour": 12,
+      "temp": 9.9,
+      "precip_prob": 29.0,
+      "weather_code": 2,
+      "wind_ms": 10.97,
+      "wind_dir_deg": 277.0,
+      "gust_ms": 24.39
+     },
+     {
+      "hour": 13,
+      "temp": 10.1,
+      "precip_prob": 31.0,
+      "weather_code": 1,
+      "wind_ms": 11.0,
+      "wind_dir_deg": 277.0,
+      "gust_ms": 24.31
+     },
+     {
+      "hour": 14,
+      "temp": 10.1,
+      "precip_prob": 34.0,
+      "weather_code": 1,
+      "wind_ms": 10.89,
+      "wind_dir_deg": 277.0,
+      "gust_ms": 23.61
+     },
+     {
+      "hour": 15,
+      "temp": 10.3,
+      "precip_prob": 37.0,
+      "weather_code": 2,
+      "wind_ms": 10.56,
+      "wind_dir_deg": 276.0,
+      "gust_ms": 24.39
+     },
+     {
+      "hour": 16,
+      "temp": 10.5,
+      "precip_prob": 40.0,
+      "weather_code": 2,
+      "wind_ms": 10.64,
+      "wind_dir_deg": 275.0,
+      "gust_ms": 24.39
+     },
+     {
+      "hour": 17,
+      "temp": 10.6,
+      "precip_prob": 43.0,
+      "weather_code": 2,
+      "wind_ms": 10.89,
+      "wind_dir_deg": 277.0,
+      "gust_ms": 24.5
+     },
+     {
+      "hour": 18,
+      "temp": 10.8,
+      "precip_prob": 45.0,
+      "weather_code": 2,
+      "wind_ms": 10.58,
+      "wind_dir_deg": 278.0,
+      "gust_ms": 24.31
+     },
+     {
+      "hour": 19,
+      "temp": 11.1,
+      "precip_prob": 46.0,
+      "weather_code": 2,
+      "wind_ms": 10.58,
+      "wind_dir_deg": 277.0,
+      "gust_ms": 23.89
+     },
+     {
+      "hour": 20,
+      "temp": 11.5,
+      "precip_prob": 48.0,
+      "weather_code": 1,
+      "wind_ms": 10.31,
+      "wind_dir_deg": 282.0,
+      "gust_ms": 24.39
+     },
+     {
+      "hour": 21,
+      "temp": 11.7,
+      "precip_prob": 49.0,
+      "weather_code": 1,
+      "wind_ms": 10.28,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 25.39
+     },
+     {
+      "hour": 22,
+      "temp": 11.8,
+      "precip_prob": 51.0,
+      "weather_code": 1,
+      "wind_ms": 10.25,
+      "wind_dir_deg": 289.0,
+      "gust_ms": 24.39
+     },
+     {
+      "hour": 23,
+      "temp": 11.8,
+      "precip_prob": 54.0,
+      "weather_code": 2,
+      "wind_ms": 10.25,
+      "wind_dir_deg": 289.0,
+      "gust_ms": 24.69
+     }
+    ]
    },
-   "wave_max_m": 4.72
+   "wave_max_m": 4.72,
+   "wave_dir_deg": 278,
+   "wave_period_s": 8.9,
+   "sea_temp_c": 22.4
   },
   {
    "date": "2027-01-03",
@@ -825,9 +1488,230 @@
     "weather_code": 51,
     "wind_max_ms": 17.1,
     "wind_gust_ms": 24.7,
-    "wind_dir_deg": 291
+    "wind_dir_deg": 291,
+    "hourly": [
+     {
+      "hour": 0,
+      "temp": 11.9,
+      "precip_prob": 57.0,
+      "weather_code": 2,
+      "wind_ms": 10.47,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 24.69
+     },
+     {
+      "hour": 1,
+      "temp": 12.0,
+      "precip_prob": 61.0,
+      "weather_code": 1,
+      "wind_ms": 12.06,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 23.81
+     },
+     {
+      "hour": 2,
+      "temp": 12.2,
+      "precip_prob": 64.0,
+      "weather_code": 1,
+      "wind_ms": 13.67,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 23.61
+     },
+     {
+      "hour": 3,
+      "temp": 12.2,
+      "precip_prob": 67.0,
+      "weather_code": 51,
+      "wind_ms": 15.28,
+      "wind_dir_deg": 293.0,
+      "gust_ms": 23.81
+     },
+     {
+      "hour": 4,
+      "temp": 12.4,
+      "precip_prob": 69.0,
+      "weather_code": 51,
+      "wind_ms": 17.14,
+      "wind_dir_deg": 296.0,
+      "gust_ms": 24.19
+     },
+     {
+      "hour": 5,
+      "temp": 12.0,
+      "precip_prob": 70.0,
+      "weather_code": 1,
+      "wind_ms": 17.08,
+      "wind_dir_deg": 294.0,
+      "gust_ms": 24.39
+     },
+     {
+      "hour": 6,
+      "temp": 12.0,
+      "precip_prob": 65.0,
+      "weather_code": 51,
+      "wind_ms": 16.81,
+      "wind_dir_deg": 295.0,
+      "gust_ms": 23.39
+     },
+     {
+      "hour": 7,
+      "temp": 12.0,
+      "precip_prob": 48.0,
+      "weather_code": 1,
+      "wind_ms": 16.33,
+      "wind_dir_deg": 297.0,
+      "gust_ms": 22.81
+     },
+     {
+      "hour": 8,
+      "temp": 11.9,
+      "precip_prob": 25.0,
+      "weather_code": 0,
+      "wind_ms": 15.67,
+      "wind_dir_deg": 298.0,
+      "gust_ms": 22.11
+     },
+     {
+      "hour": 9,
+      "temp": 11.8,
+      "precip_prob": 8.0,
+      "weather_code": 0,
+      "wind_ms": 15.03,
+      "wind_dir_deg": 296.0,
+      "gust_ms": 21.31
+     },
+     {
+      "hour": 10,
+      "temp": 11.6,
+      "precip_prob": 1.0,
+      "weather_code": 0,
+      "wind_ms": 14.61,
+      "wind_dir_deg": 293.0,
+      "gust_ms": 20.5
+     },
+     {
+      "hour": 11,
+      "temp": 11.5,
+      "precip_prob": 0.0,
+      "weather_code": 0,
+      "wind_ms": 14.22,
+      "wind_dir_deg": 292.0,
+      "gust_ms": 19.81
+     },
+     {
+      "hour": 12,
+      "temp": 11.3,
+      "precip_prob": 0.0,
+      "weather_code": 0,
+      "wind_ms": 14.14,
+      "wind_dir_deg": 293.0,
+      "gust_ms": 19.19
+     },
+     {
+      "hour": 13,
+      "temp": 11.3,
+      "precip_prob": 0.0,
+      "weather_code": 0,
+      "wind_ms": 14.0,
+      "wind_dir_deg": 293.0,
+      "gust_ms": 19.11
+     },
+     {
+      "hour": 14,
+      "temp": 11.3,
+      "precip_prob": 0.0,
+      "weather_code": 0,
+      "wind_ms": 14.11,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 19.0
+     },
+     {
+      "hour": 15,
+      "temp": 11.4,
+      "precip_prob": 0.0,
+      "weather_code": 0,
+      "wind_ms": 14.08,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 19.11
+     },
+     {
+      "hour": 16,
+      "temp": 12.2,
+      "precip_prob": 0.0,
+      "weather_code": 0,
+      "wind_ms": 13.5,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 19.0
+     },
+     {
+      "hour": 17,
+      "temp": 12.4,
+      "precip_prob": 0.0,
+      "weather_code": 1,
+      "wind_ms": 12.81,
+      "wind_dir_deg": 284.0,
+      "gust_ms": 18.31
+     },
+     {
+      "hour": 18,
+      "temp": 12.7,
+      "precip_prob": 0.0,
+      "weather_code": 2,
+      "wind_ms": 12.25,
+      "wind_dir_deg": 283.0,
+      "gust_ms": 17.31
+     },
+     {
+      "hour": 19,
+      "temp": 12.5,
+      "precip_prob": 0.0,
+      "weather_code": 3,
+      "wind_ms": 11.78,
+      "wind_dir_deg": 285.0,
+      "gust_ms": 16.5
+     },
+     {
+      "hour": 20,
+      "temp": 12.2,
+      "precip_prob": 0.0,
+      "weather_code": 1,
+      "wind_ms": 11.06,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 15.89
+     },
+     {
+      "hour": 21,
+      "temp": 12.1,
+      "precip_prob": 0.0,
+      "weather_code": 2,
+      "wind_ms": 10.72,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 15.0
+     },
+     {
+      "hour": 22,
+      "temp": 12.3,
+      "precip_prob": 0.0,
+      "weather_code": 2,
+      "wind_ms": 10.53,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 14.69
+     },
+     {
+      "hour": 23,
+      "temp": 12.5,
+      "precip_prob": 0.0,
+      "weather_code": 3,
+      "wind_ms": 10.44,
+      "wind_dir_deg": 287.0,
+      "gust_ms": 14.69
+     }
+    ]
    },
-   "wave_max_m": 4.06
+   "wave_max_m": 4.06,
+   "wave_dir_deg": 283,
+   "wave_period_s": 8.0,
+   "sea_temp_c": 22.3
   },
   {
    "date": "2027-01-04",
@@ -1034,9 +1918,230 @@
     "weather_code": 51,
     "wind_max_ms": 13.2,
     "wind_gust_ms": 19.2,
-    "wind_dir_deg": 290
+    "wind_dir_deg": 290,
+    "hourly": [
+     {
+      "hour": 0,
+      "temp": 12.6,
+      "precip_prob": 0.0,
+      "weather_code": 3,
+      "wind_ms": 10.53,
+      "wind_dir_deg": 287.0,
+      "gust_ms": 14.89
+     },
+     {
+      "hour": 1,
+      "temp": 12.4,
+      "precip_prob": 2.0,
+      "weather_code": 51,
+      "wind_ms": 10.94,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 15.31
+     },
+     {
+      "hour": 2,
+      "temp": 11.9,
+      "precip_prob": 4.0,
+      "weather_code": 51,
+      "wind_ms": 11.5,
+      "wind_dir_deg": 290.0,
+      "gust_ms": 16.0
+     },
+     {
+      "hour": 3,
+      "temp": 11.6,
+      "precip_prob": 6.0,
+      "weather_code": 51,
+      "wind_ms": 11.92,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 16.39
+     },
+     {
+      "hour": 4,
+      "temp": 11.4,
+      "precip_prob": 6.0,
+      "weather_code": 51,
+      "wind_ms": 11.81,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 16.39
+     },
+     {
+      "hour": 5,
+      "temp": 11.3,
+      "precip_prob": 5.0,
+      "weather_code": 51,
+      "wind_ms": 11.53,
+      "wind_dir_deg": 289.0,
+      "gust_ms": 16.31
+     },
+     {
+      "hour": 6,
+      "temp": 11.2,
+      "precip_prob": 6.0,
+      "weather_code": 51,
+      "wind_ms": 11.47,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 16.31
+     },
+     {
+      "hour": 7,
+      "temp": 11.2,
+      "precip_prob": 12.0,
+      "weather_code": 51,
+      "wind_ms": 12.0,
+      "wind_dir_deg": 289.0,
+      "gust_ms": 16.81
+     },
+     {
+      "hour": 8,
+      "temp": 11.3,
+      "precip_prob": 21.0,
+      "weather_code": 51,
+      "wind_ms": 12.69,
+      "wind_dir_deg": 292.0,
+      "gust_ms": 17.61
+     },
+     {
+      "hour": 9,
+      "temp": 11.4,
+      "precip_prob": 25.0,
+      "weather_code": 51,
+      "wind_ms": 13.22,
+      "wind_dir_deg": 293.0,
+      "gust_ms": 18.11
+     },
+     {
+      "hour": 10,
+      "temp": 11.6,
+      "precip_prob": 20.0,
+      "weather_code": 1,
+      "wind_ms": 13.25,
+      "wind_dir_deg": 292.0,
+      "gust_ms": 18.19
+     },
+     {
+      "hour": 11,
+      "temp": 11.8,
+      "precip_prob": 11.0,
+      "weather_code": 1,
+      "wind_ms": 13.06,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 18.0
+     },
+     {
+      "hour": 12,
+      "temp": 12.0,
+      "precip_prob": 6.0,
+      "weather_code": 1,
+      "wind_ms": 12.81,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 18.0
+     },
+     {
+      "hour": 13,
+      "temp": 12.1,
+      "precip_prob": 8.0,
+      "weather_code": 51,
+      "wind_ms": 12.69,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 18.39
+     },
+     {
+      "hour": 14,
+      "temp": 12.1,
+      "precip_prob": 14.0,
+      "weather_code": 51,
+      "wind_ms": 12.58,
+      "wind_dir_deg": 292.0,
+      "gust_ms": 19.0
+     },
+     {
+      "hour": 15,
+      "temp": 12.2,
+      "precip_prob": 18.0,
+      "weather_code": 51,
+      "wind_ms": 12.53,
+      "wind_dir_deg": 292.0,
+      "gust_ms": 19.19
+     },
+     {
+      "hour": 16,
+      "temp": 12.3,
+      "precip_prob": 17.0,
+      "weather_code": 0,
+      "wind_ms": 12.47,
+      "wind_dir_deg": 290.0,
+      "gust_ms": 18.69
+     },
+     {
+      "hour": 17,
+      "temp": 12.4,
+      "precip_prob": 15.0,
+      "weather_code": 0,
+      "wind_ms": 12.5,
+      "wind_dir_deg": 287.0,
+      "gust_ms": 17.81
+     },
+     {
+      "hour": 18,
+      "temp": 12.6,
+      "precip_prob": 14.0,
+      "weather_code": 1,
+      "wind_ms": 12.47,
+      "wind_dir_deg": 286.0,
+      "gust_ms": 17.11
+     },
+     {
+      "hour": 19,
+      "temp": 13.0,
+      "precip_prob": 16.0,
+      "weather_code": 1,
+      "wind_ms": 12.31,
+      "wind_dir_deg": 287.0,
+      "gust_ms": 16.89
+     },
+     {
+      "hour": 20,
+      "temp": 13.5,
+      "precip_prob": 19.0,
+      "weather_code": 1,
+      "wind_ms": 12.06,
+      "wind_dir_deg": 290.0,
+      "gust_ms": 16.89
+     },
+     {
+      "hour": 21,
+      "temp": 13.8,
+      "precip_prob": 20.0,
+      "weather_code": 1,
+      "wind_ms": 11.86,
+      "wind_dir_deg": 292.0,
+      "gust_ms": 16.89
+     },
+     {
+      "hour": 22,
+      "temp": 13.8,
+      "precip_prob": 18.0,
+      "weather_code": 1,
+      "wind_ms": 11.53,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 16.61
+     },
+     {
+      "hour": 23,
+      "temp": 13.6,
+      "precip_prob": 14.0,
+      "weather_code": 0,
+      "wind_ms": 11.22,
+      "wind_dir_deg": 290.0,
+      "gust_ms": 16.31
+     }
+    ]
    },
-   "wave_max_m": 2.5
+   "wave_max_m": 2.5,
+   "wave_dir_deg": 286,
+   "wave_period_s": 6.7,
+   "sea_temp_c": 22.1
   },
   {
    "date": "2027-01-05",
@@ -1243,9 +2348,230 @@
     "weather_code": 51,
     "wind_max_ms": 12.3,
     "wind_gust_ms": 17.0,
-    "wind_dir_deg": 289
+    "wind_dir_deg": 289,
+    "hourly": [
+     {
+      "hour": 0,
+      "temp": 13.4,
+      "precip_prob": 12.0,
+      "weather_code": 0,
+      "wind_ms": 11.11,
+      "wind_dir_deg": 289.0,
+      "gust_ms": 16.11
+     },
+     {
+      "hour": 1,
+      "temp": 13.3,
+      "precip_prob": 12.0,
+      "weather_code": 1,
+      "wind_ms": 11.33,
+      "wind_dir_deg": 290.0,
+      "gust_ms": 16.11
+     },
+     {
+      "hour": 2,
+      "temp": 13.1,
+      "precip_prob": 14.0,
+      "weather_code": 1,
+      "wind_ms": 11.72,
+      "wind_dir_deg": 292.0,
+      "gust_ms": 16.31
+     },
+     {
+      "hour": 3,
+      "temp": 12.9,
+      "precip_prob": 18.0,
+      "weather_code": 1,
+      "wind_ms": 12.0,
+      "wind_dir_deg": 293.0,
+      "gust_ms": 16.39
+     },
+     {
+      "hour": 4,
+      "temp": 12.8,
+      "precip_prob": 27.0,
+      "weather_code": 1,
+      "wind_ms": 12.0,
+      "wind_dir_deg": 294.0,
+      "gust_ms": 16.5
+     },
+     {
+      "hour": 5,
+      "temp": 12.8,
+      "precip_prob": 39.0,
+      "weather_code": 1,
+      "wind_ms": 11.81,
+      "wind_dir_deg": 295.0,
+      "gust_ms": 16.5
+     },
+     {
+      "hour": 6,
+      "temp": 12.7,
+      "precip_prob": 47.0,
+      "weather_code": 1,
+      "wind_ms": 11.75,
+      "wind_dir_deg": 295.0,
+      "gust_ms": 16.5
+     },
+     {
+      "hour": 7,
+      "temp": 12.7,
+      "precip_prob": 47.0,
+      "weather_code": 51,
+      "wind_ms": 11.86,
+      "wind_dir_deg": 296.0,
+      "gust_ms": 16.5
+     },
+     {
+      "hour": 8,
+      "temp": 12.8,
+      "precip_prob": 43.0,
+      "weather_code": 51,
+      "wind_ms": 12.06,
+      "wind_dir_deg": 295.0,
+      "gust_ms": 16.5
+     },
+     {
+      "hour": 9,
+      "temp": 12.8,
+      "precip_prob": 39.0,
+      "weather_code": 51,
+      "wind_ms": 12.19,
+      "wind_dir_deg": 294.0,
+      "gust_ms": 16.5
+     },
+     {
+      "hour": 10,
+      "temp": 12.8,
+      "precip_prob": 35.0,
+      "weather_code": 2,
+      "wind_ms": 12.28,
+      "wind_dir_deg": 292.0,
+      "gust_ms": 16.61
+     },
+     {
+      "hour": 11,
+      "temp": 12.8,
+      "precip_prob": 30.0,
+      "weather_code": 2,
+      "wind_ms": 12.28,
+      "wind_dir_deg": 289.0,
+      "gust_ms": 16.81
+     },
+     {
+      "hour": 12,
+      "temp": 12.8,
+      "precip_prob": 27.0,
+      "weather_code": 2,
+      "wind_ms": 12.28,
+      "wind_dir_deg": 287.0,
+      "gust_ms": 16.89
+     },
+     {
+      "hour": 13,
+      "temp": 12.8,
+      "precip_prob": 26.0,
+      "weather_code": 2,
+      "wind_ms": 12.17,
+      "wind_dir_deg": 285.0,
+      "gust_ms": 17.0
+     },
+     {
+      "hour": 14,
+      "temp": 12.9,
+      "precip_prob": 25.0,
+      "weather_code": 2,
+      "wind_ms": 12.0,
+      "wind_dir_deg": 284.0,
+      "gust_ms": 17.0
+     },
+     {
+      "hour": 15,
+      "temp": 12.9,
+      "precip_prob": 24.0,
+      "weather_code": 1,
+      "wind_ms": 11.86,
+      "wind_dir_deg": 283.0,
+      "gust_ms": 16.89
+     },
+     {
+      "hour": 16,
+      "temp": 13.1,
+      "precip_prob": 21.0,
+      "weather_code": 1,
+      "wind_ms": 11.81,
+      "wind_dir_deg": 283.0,
+      "gust_ms": 16.69
+     },
+     {
+      "hour": 17,
+      "temp": 13.2,
+      "precip_prob": 17.0,
+      "weather_code": 1,
+      "wind_ms": 11.78,
+      "wind_dir_deg": 283.0,
+      "gust_ms": 16.31
+     },
+     {
+      "hour": 18,
+      "temp": 13.3,
+      "precip_prob": 14.0,
+      "weather_code": 1,
+      "wind_ms": 11.75,
+      "wind_dir_deg": 284.0,
+      "gust_ms": 16.11
+     },
+     {
+      "hour": 19,
+      "temp": 13.2,
+      "precip_prob": 13.0,
+      "weather_code": 1,
+      "wind_ms": 11.78,
+      "wind_dir_deg": 285.0,
+      "gust_ms": 16.11
+     },
+     {
+      "hour": 20,
+      "temp": 13.1,
+      "precip_prob": 12.0,
+      "weather_code": 1,
+      "wind_ms": 11.78,
+      "wind_dir_deg": 287.0,
+      "gust_ms": 16.19
+     },
+     {
+      "hour": 21,
+      "temp": 12.9,
+      "precip_prob": 12.0,
+      "weather_code": 1,
+      "wind_ms": 11.81,
+      "wind_dir_deg": 289.0,
+      "gust_ms": 16.31
+     },
+     {
+      "hour": 22,
+      "temp": 12.7,
+      "precip_prob": 11.0,
+      "weather_code": 1,
+      "wind_ms": 11.78,
+      "wind_dir_deg": 290.0,
+      "gust_ms": 16.19
+     },
+     {
+      "hour": 23,
+      "temp": 12.5,
+      "precip_prob": 11.0,
+      "weather_code": 1,
+      "wind_ms": 11.78,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 16.11
+     }
+    ]
    },
-   "wave_max_m": 2.4
+   "wave_max_m": 2.4,
+   "wave_dir_deg": 290,
+   "wave_period_s": 6.6,
+   "sea_temp_c": 22.0
   },
   {
    "date": "2027-01-06",
@@ -1452,9 +2778,230 @@
     "weather_code": 51,
     "wind_max_ms": 14.5,
     "wind_gust_ms": 19.7,
-    "wind_dir_deg": 283
+    "wind_dir_deg": 283,
+    "hourly": [
+     {
+      "hour": 0,
+      "temp": 12.4,
+      "precip_prob": 10.0,
+      "weather_code": 1,
+      "wind_ms": 11.81,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 16.11
+     },
+     {
+      "hour": 1,
+      "temp": 12.5,
+      "precip_prob": 10.0,
+      "weather_code": 2,
+      "wind_ms": 12.06,
+      "wind_dir_deg": 289.0,
+      "gust_ms": 16.39
+     },
+     {
+      "hour": 2,
+      "temp": 12.7,
+      "precip_prob": 10.0,
+      "weather_code": 2,
+      "wind_ms": 12.44,
+      "wind_dir_deg": 285.0,
+      "gust_ms": 16.81
+     },
+     {
+      "hour": 3,
+      "temp": 12.8,
+      "precip_prob": 10.0,
+      "weather_code": 3,
+      "wind_ms": 12.72,
+      "wind_dir_deg": 283.0,
+      "gust_ms": 17.11
+     },
+     {
+      "hour": 4,
+      "temp": 12.6,
+      "precip_prob": 10.0,
+      "weather_code": 3,
+      "wind_ms": 11.58,
+      "wind_dir_deg": 285.0,
+      "gust_ms": 17.69
+     },
+     {
+      "hour": 5,
+      "temp": 12.4,
+      "precip_prob": 9.0,
+      "weather_code": 3,
+      "wind_ms": 11.39,
+      "wind_dir_deg": 287.0,
+      "gust_ms": 17.31
+     },
+     {
+      "hour": 6,
+      "temp": 12.3,
+      "precip_prob": 9.0,
+      "weather_code": 3,
+      "wind_ms": 11.14,
+      "wind_dir_deg": 289.0,
+      "gust_ms": 16.81
+     },
+     {
+      "hour": 7,
+      "temp": 12.1,
+      "precip_prob": 9.0,
+      "weather_code": 3,
+      "wind_ms": 11.0,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 16.39
+     },
+     {
+      "hour": 8,
+      "temp": 12.0,
+      "precip_prob": 10.0,
+      "weather_code": 3,
+      "wind_ms": 10.97,
+      "wind_dir_deg": 292.0,
+      "gust_ms": 16.11
+     },
+     {
+      "hour": 9,
+      "temp": 11.9,
+      "precip_prob": 12.0,
+      "weather_code": 3,
+      "wind_ms": 11.03,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 16.11
+     },
+     {
+      "hour": 10,
+      "temp": 12.0,
+      "precip_prob": 16.0,
+      "weather_code": 51,
+      "wind_ms": 11.28,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 16.39
+     },
+     {
+      "hour": 11,
+      "temp": 12.2,
+      "precip_prob": 21.0,
+      "weather_code": 51,
+      "wind_ms": 11.83,
+      "wind_dir_deg": 282.0,
+      "gust_ms": 16.89
+     },
+     {
+      "hour": 12,
+      "temp": 12.5,
+      "precip_prob": 27.0,
+      "weather_code": 51,
+      "wind_ms": 12.58,
+      "wind_dir_deg": 277.0,
+      "gust_ms": 17.5
+     },
+     {
+      "hour": 13,
+      "temp": 12.7,
+      "precip_prob": 32.0,
+      "weather_code": 51,
+      "wind_ms": 13.42,
+      "wind_dir_deg": 272.0,
+      "gust_ms": 18.19
+     },
+     {
+      "hour": 14,
+      "temp": 12.9,
+      "precip_prob": 38.0,
+      "weather_code": 51,
+      "wind_ms": 14.14,
+      "wind_dir_deg": 269.0,
+      "gust_ms": 18.81
+     },
+     {
+      "hour": 15,
+      "temp": 13.0,
+      "precip_prob": 43.0,
+      "weather_code": 51,
+      "wind_ms": 14.5,
+      "wind_dir_deg": 268.0,
+      "gust_ms": 19.19
+     },
+     {
+      "hour": 16,
+      "temp": 13.0,
+      "precip_prob": 47.0,
+      "weather_code": 51,
+      "wind_ms": 14.44,
+      "wind_dir_deg": 270.0,
+      "gust_ms": 19.39
+     },
+     {
+      "hour": 17,
+      "temp": 12.9,
+      "precip_prob": 51.0,
+      "weather_code": 51,
+      "wind_ms": 14.03,
+      "wind_dir_deg": 273.0,
+      "gust_ms": 19.5
+     },
+     {
+      "hour": 18,
+      "temp": 12.7,
+      "precip_prob": 54.0,
+      "weather_code": 51,
+      "wind_ms": 13.56,
+      "wind_dir_deg": 277.0,
+      "gust_ms": 19.5
+     },
+     {
+      "hour": 19,
+      "temp": 12.5,
+      "precip_prob": 57.0,
+      "weather_code": 51,
+      "wind_ms": 13.11,
+      "wind_dir_deg": 283.0,
+      "gust_ms": 19.5
+     },
+     {
+      "hour": 20,
+      "temp": 12.3,
+      "precip_prob": 58.0,
+      "weather_code": 51,
+      "wind_ms": 12.86,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 19.5
+     },
+     {
+      "hour": 21,
+      "temp": 12.2,
+      "precip_prob": 59.0,
+      "weather_code": 51,
+      "wind_ms": 12.86,
+      "wind_dir_deg": 292.0,
+      "gust_ms": 19.5
+     },
+     {
+      "hour": 22,
+      "temp": 12.0,
+      "precip_prob": 58.0,
+      "weather_code": 51,
+      "wind_ms": 13.08,
+      "wind_dir_deg": 294.0,
+      "gust_ms": 19.61
+     },
+     {
+      "hour": 23,
+      "temp": 11.9,
+      "precip_prob": 56.0,
+      "weather_code": 51,
+      "wind_ms": 13.47,
+      "wind_dir_deg": 296.0,
+      "gust_ms": 19.69
+     }
+    ]
    },
-   "wave_max_m": 2.32
+   "wave_max_m": 2.32,
+   "wave_dir_deg": 287,
+   "wave_period_s": 6.5,
+   "sea_temp_c": 21.9
   },
   {
    "date": "2027-01-07",
@@ -1661,9 +3208,230 @@
     "weather_code": 51,
     "wind_max_ms": 14.6,
     "wind_gust_ms": 20.6,
-    "wind_dir_deg": 296
+    "wind_dir_deg": 296,
+    "hourly": [
+     {
+      "hour": 0,
+      "temp": 11.7,
+      "precip_prob": 53.0,
+      "weather_code": 51,
+      "wind_ms": 13.94,
+      "wind_dir_deg": 297.0,
+      "gust_ms": 19.81
+     },
+     {
+      "hour": 1,
+      "temp": 11.5,
+      "precip_prob": 50.0,
+      "weather_code": 51,
+      "wind_ms": 14.36,
+      "wind_dir_deg": 298.0,
+      "gust_ms": 19.89
+     },
+     {
+      "hour": 2,
+      "temp": 11.4,
+      "precip_prob": 47.0,
+      "weather_code": 51,
+      "wind_ms": 14.58,
+      "wind_dir_deg": 298.0,
+      "gust_ms": 20.0
+     },
+     {
+      "hour": 3,
+      "temp": 11.2,
+      "precip_prob": 43.0,
+      "weather_code": 51,
+      "wind_ms": 14.61,
+      "wind_dir_deg": 298.0,
+      "gust_ms": 20.11
+     },
+     {
+      "hour": 4,
+      "temp": 11.1,
+      "precip_prob": 39.0,
+      "weather_code": 2,
+      "wind_ms": 14.31,
+      "wind_dir_deg": 298.0,
+      "gust_ms": 20.19
+     },
+     {
+      "hour": 5,
+      "temp": 10.9,
+      "precip_prob": 34.0,
+      "weather_code": 1,
+      "wind_ms": 13.69,
+      "wind_dir_deg": 298.0,
+      "gust_ms": 20.39
+     },
+     {
+      "hour": 6,
+      "temp": 10.7,
+      "precip_prob": 30.0,
+      "weather_code": 1,
+      "wind_ms": 12.94,
+      "wind_dir_deg": 297.0,
+      "gust_ms": 20.5
+     },
+     {
+      "hour": 7,
+      "temp": 10.5,
+      "precip_prob": 26.0,
+      "weather_code": 1,
+      "wind_ms": 12.17,
+      "wind_dir_deg": 296.0,
+      "gust_ms": 20.61
+     },
+     {
+      "hour": 8,
+      "temp": 10.4,
+      "precip_prob": 22.0,
+      "weather_code": 0,
+      "wind_ms": 11.53,
+      "wind_dir_deg": 294.0,
+      "gust_ms": 20.5
+     },
+     {
+      "hour": 9,
+      "temp": 10.4,
+      "precip_prob": 20.0,
+      "weather_code": 0,
+      "wind_ms": 11.11,
+      "wind_dir_deg": 293.0,
+      "gust_ms": 20.31
+     },
+     {
+      "hour": 10,
+      "temp": 10.4,
+      "precip_prob": 19.0,
+      "weather_code": 0,
+      "wind_ms": 10.97,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 19.81
+     },
+     {
+      "hour": 11,
+      "temp": 10.5,
+      "precip_prob": 19.0,
+      "weather_code": 0,
+      "wind_ms": 11.06,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 19.0
+     },
+     {
+      "hour": 12,
+      "temp": 10.7,
+      "precip_prob": 20.0,
+      "weather_code": 0,
+      "wind_ms": 11.22,
+      "wind_dir_deg": 286.0,
+      "gust_ms": 18.0
+     },
+     {
+      "hour": 13,
+      "temp": 10.9,
+      "precip_prob": 21.0,
+      "weather_code": 0,
+      "wind_ms": 11.47,
+      "wind_dir_deg": 284.0,
+      "gust_ms": 17.11
+     },
+     {
+      "hour": 14,
+      "temp": 11.0,
+      "precip_prob": 21.0,
+      "weather_code": 0,
+      "wind_ms": 11.64,
+      "wind_dir_deg": 283.0,
+      "gust_ms": 16.39
+     },
+     {
+      "hour": 15,
+      "temp": 11.1,
+      "precip_prob": 22.0,
+      "weather_code": 1,
+      "wind_ms": 11.67,
+      "wind_dir_deg": 283.0,
+      "gust_ms": 15.89
+     },
+     {
+      "hour": 16,
+      "temp": 11.1,
+      "precip_prob": 22.0,
+      "weather_code": 51,
+      "wind_ms": 11.64,
+      "wind_dir_deg": 286.0,
+      "gust_ms": 15.81
+     },
+     {
+      "hour": 17,
+      "temp": 11.0,
+      "precip_prob": 21.0,
+      "weather_code": 51,
+      "wind_ms": 11.69,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 15.89
+     },
+     {
+      "hour": 18,
+      "temp": 11.0,
+      "precip_prob": 21.0,
+      "weather_code": 51,
+      "wind_ms": 11.81,
+      "wind_dir_deg": 296.0,
+      "gust_ms": 16.19
+     },
+     {
+      "hour": 19,
+      "temp": 10.9,
+      "precip_prob": 20.0,
+      "weather_code": 51,
+      "wind_ms": 11.89,
+      "wind_dir_deg": 302.0,
+      "gust_ms": 16.61
+     },
+     {
+      "hour": 20,
+      "temp": 10.8,
+      "precip_prob": 20.0,
+      "weather_code": 51,
+      "wind_ms": 11.81,
+      "wind_dir_deg": 307.0,
+      "gust_ms": 16.89
+     },
+     {
+      "hour": 21,
+      "temp": 10.7,
+      "precip_prob": 20.0,
+      "weather_code": 51,
+      "wind_ms": 11.5,
+      "wind_dir_deg": 312.0,
+      "gust_ms": 17.0
+     },
+     {
+      "hour": 22,
+      "temp": 10.6,
+      "precip_prob": 21.0,
+      "weather_code": 51,
+      "wind_ms": 10.75,
+      "wind_dir_deg": 317.0,
+      "gust_ms": 17.0
+     },
+     {
+      "hour": 23,
+      "temp": 10.4,
+      "precip_prob": 23.0,
+      "weather_code": 51,
+      "wind_ms": 9.69,
+      "wind_dir_deg": 324.0,
+      "gust_ms": 17.11
+     }
+    ]
    },
-   "wave_max_m": 2.6
+   "wave_max_m": 2.6,
+   "wave_dir_deg": 292,
+   "wave_period_s": 6.65,
+   "sea_temp_c": 21.7
   },
   {
    "date": "2027-01-08",
@@ -1866,9 +3634,230 @@
     "weather_code": 51,
     "wind_max_ms": 8.9,
     "wind_gust_ms": 17.1,
-    "wind_dir_deg": 314
+    "wind_dir_deg": 314,
+    "hourly": [
+     {
+      "hour": 0,
+      "temp": 10.3,
+      "precip_prob": 25.0,
+      "weather_code": 51,
+      "wind_ms": 8.67,
+      "wind_dir_deg": 333.0,
+      "gust_ms": 17.11
+     },
+     {
+      "hour": 1,
+      "temp": 10.1,
+      "precip_prob": 27.0,
+      "weather_code": 51,
+      "wind_ms": 7.67,
+      "wind_dir_deg": 343.0,
+      "gust_ms": 17.0
+     },
+     {
+      "hour": 2,
+      "temp": 10.0,
+      "precip_prob": 28.0,
+      "weather_code": 51,
+      "wind_ms": 6.92,
+      "wind_dir_deg": 355.0,
+      "gust_ms": 16.69
+     },
+     {
+      "hour": 3,
+      "temp": 9.9,
+      "precip_prob": 29.0,
+      "weather_code": 51,
+      "wind_ms": 6.36,
+      "wind_dir_deg": 5.0,
+      "gust_ms": 16.19
+     },
+     {
+      "hour": 4,
+      "temp": 9.9,
+      "precip_prob": 29.0,
+      "weather_code": 51,
+      "wind_ms": 5.78,
+      "wind_dir_deg": 12.0,
+      "gust_ms": 15.39
+     },
+     {
+      "hour": 5,
+      "temp": 9.9,
+      "precip_prob": 28.0,
+      "weather_code": 51,
+      "wind_ms": 5.0,
+      "wind_dir_deg": 21.0,
+      "gust_ms": 14.31
+     },
+     {
+      "hour": 6,
+      "temp": 10.0,
+      "precip_prob": 27.0,
+      "weather_code": 51,
+      "wind_ms": 4.19,
+      "wind_dir_deg": 31.0,
+      "gust_ms": 13.11
+     },
+     {
+      "hour": 7,
+      "temp": 10.0,
+      "precip_prob": 26.0,
+      "weather_code": 51,
+      "wind_ms": 3.44,
+      "wind_dir_deg": 42.0,
+      "gust_ms": 11.81
+     },
+     {
+      "hour": 8,
+      "temp": 10.1,
+      "precip_prob": 25.0,
+      "weather_code": 51,
+      "wind_ms": 2.75,
+      "wind_dir_deg": 55.0,
+      "gust_ms": 10.69
+     },
+     {
+      "hour": 9,
+      "temp": 10.2,
+      "precip_prob": 24.0,
+      "weather_code": 51,
+      "wind_ms": 2.17,
+      "wind_dir_deg": 64.0,
+      "gust_ms": 9.69
+     },
+     {
+      "hour": 10,
+      "temp": 10.3,
+      "precip_prob": 24.0,
+      "weather_code": 2,
+      "wind_ms": 1.44,
+      "wind_dir_deg": 68.0,
+      "gust_ms": 8.89
+     },
+     {
+      "hour": 11,
+      "temp": 10.5,
+      "precip_prob": 24.0,
+      "weather_code": 2,
+      "wind_ms": 0.53,
+      "wind_dir_deg": 56.0,
+      "gust_ms": 8.11
+     },
+     {
+      "hour": 12,
+      "temp": 10.6,
+      "precip_prob": 25.0,
+      "weather_code": 2,
+      "wind_ms": 0.72,
+      "wind_dir_deg": 286.0,
+      "gust_ms": 7.39
+     },
+     {
+      "hour": 13,
+      "temp": 10.7,
+      "precip_prob": 25.0,
+      "weather_code": 2,
+      "wind_ms": 1.92,
+      "wind_dir_deg": 276.0,
+      "gust_ms": 6.89
+     },
+     {
+      "hour": 14,
+      "temp": 10.9,
+      "precip_prob": 26.0,
+      "weather_code": 2,
+      "wind_ms": 3.06,
+      "wind_dir_deg": 275.0,
+      "gust_ms": 6.61
+     },
+     {
+      "hour": 15,
+      "temp": 11.0,
+      "precip_prob": 27.0,
+      "weather_code": 2,
+      "wind_ms": 4.06,
+      "wind_dir_deg": 274.0,
+      "gust_ms": 6.61
+     },
+     {
+      "hour": 16,
+      "temp": 11.1,
+      "precip_prob": 29.0,
+      "weather_code": 51,
+      "wind_ms": 4.92,
+      "wind_dir_deg": 275.0,
+      "gust_ms": 7.11
+     },
+     {
+      "hour": 17,
+      "temp": 11.3,
+      "precip_prob": 31.0,
+      "weather_code": 51,
+      "wind_ms": 5.83,
+      "wind_dir_deg": 276.0,
+      "gust_ms": 8.0
+     },
+     {
+      "hour": 18,
+      "temp": 11.4,
+      "precip_prob": 33.0,
+      "weather_code": 51,
+      "wind_ms": 6.67,
+      "wind_dir_deg": 278.0,
+      "gust_ms": 9.11
+     },
+     {
+      "hour": 19,
+      "temp": 11.5,
+      "precip_prob": 35.0,
+      "weather_code": 51,
+      "wind_ms": 7.44,
+      "wind_dir_deg": 279.0,
+      "gust_ms": 10.31
+     },
+     {
+      "hour": 20,
+      "temp": 11.6,
+      "precip_prob": 36.0,
+      "weather_code": 51,
+      "wind_ms": 8.08,
+      "wind_dir_deg": 280.0,
+      "gust_ms": 11.39
+     },
+     {
+      "hour": 21,
+      "temp": 11.7,
+      "precip_prob": 37.0,
+      "weather_code": 51,
+      "wind_ms": 8.58,
+      "wind_dir_deg": 281.0,
+      "gust_ms": 12.11
+     },
+     {
+      "hour": 22,
+      "temp": 11.8,
+      "precip_prob": 37.0,
+      "weather_code": 51,
+      "wind_ms": 8.86,
+      "wind_dir_deg": 283.0,
+      "gust_ms": 12.5
+     },
+     {
+      "hour": 23,
+      "temp": 12.0,
+      "precip_prob": 37.0,
+      "weather_code": 51,
+      "wind_ms": 8.92,
+      "wind_dir_deg": 284.0,
+      "gust_ms": 12.61
+     }
+    ]
    },
-   "wave_max_m": 2.0
+   "wave_max_m": 2.0,
+   "wave_dir_deg": 320,
+   "wave_period_s": 6.8,
+   "sea_temp_c": 21.6
   },
   {
    "date": "2027-01-09",
@@ -2063,9 +4052,230 @@
     "weather_code": 51,
     "wind_max_ms": 12.7,
     "wind_gust_ms": 17.6,
-    "wind_dir_deg": 294
+    "wind_dir_deg": 294,
+    "hourly": [
+     {
+      "hour": 0,
+      "temp": 12.1,
+      "precip_prob": 36.0,
+      "weather_code": 51,
+      "wind_ms": 8.92,
+      "wind_dir_deg": 285.0,
+      "gust_ms": 12.5
+     },
+     {
+      "hour": 1,
+      "temp": 12.2,
+      "precip_prob": 35.0,
+      "weather_code": 51,
+      "wind_ms": 8.83,
+      "wind_dir_deg": 287.0,
+      "gust_ms": 12.5
+     },
+     {
+      "hour": 2,
+      "temp": 12.2,
+      "precip_prob": 33.0,
+      "weather_code": 51,
+      "wind_ms": 8.86,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 12.5
+     },
+     {
+      "hour": 3,
+      "temp": 12.3,
+      "precip_prob": 31.0,
+      "weather_code": 51,
+      "wind_ms": 9.03,
+      "wind_dir_deg": 290.0,
+      "gust_ms": 12.81
+     },
+     {
+      "hour": 4,
+      "temp": 12.3,
+      "precip_prob": 28.0,
+      "weather_code": 51,
+      "wind_ms": 9.36,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 13.31
+     },
+     {
+      "hour": 5,
+      "temp": 12.2,
+      "precip_prob": 24.0,
+      "weather_code": 51,
+      "wind_ms": 9.83,
+      "wind_dir_deg": 291.0,
+      "gust_ms": 14.11
+     },
+     {
+      "hour": 6,
+      "temp": 12.1,
+      "precip_prob": 21.0,
+      "weather_code": 51,
+      "wind_ms": 10.31,
+      "wind_dir_deg": 292.0,
+      "gust_ms": 14.89
+     },
+     {
+      "hour": 7,
+      "temp": 12.0,
+      "precip_prob": 18.0,
+      "weather_code": 51,
+      "wind_ms": 10.83,
+      "wind_dir_deg": 293.0,
+      "gust_ms": 15.69
+     },
+     {
+      "hour": 8,
+      "temp": 12.0,
+      "precip_prob": 14.0,
+      "weather_code": 51,
+      "wind_ms": 11.36,
+      "wind_dir_deg": 293.0,
+      "gust_ms": 16.39
+     },
+     {
+      "hour": 9,
+      "temp": 12.0,
+      "precip_prob": 12.0,
+      "weather_code": 51,
+      "wind_ms": 11.72,
+      "wind_dir_deg": 293.0,
+      "gust_ms": 16.89
+     },
+     {
+      "hour": 10,
+      "temp": 12.1,
+      "precip_prob": 11.0,
+      "weather_code": 0,
+      "wind_ms": 11.97,
+      "wind_dir_deg": 293.0,
+      "gust_ms": 17.19
+     },
+     {
+      "hour": 11,
+      "temp": 12.2,
+      "precip_prob": 12.0,
+      "weather_code": 0,
+      "wind_ms": 12.22,
+      "wind_dir_deg": 293.0,
+      "gust_ms": 17.31
+     },
+     {
+      "hour": 12,
+      "temp": 12.5,
+      "precip_prob": 12.0,
+      "weather_code": 0,
+      "wind_ms": 12.42,
+      "wind_dir_deg": 293.0,
+      "gust_ms": 17.31
+     },
+     {
+      "hour": 13,
+      "temp": 12.7,
+      "precip_prob": 13.0,
+      "weather_code": 0,
+      "wind_ms": 12.56,
+      "wind_dir_deg": 292.0,
+      "gust_ms": 17.19
+     },
+     {
+      "hour": 14,
+      "temp": 12.9,
+      "precip_prob": 14.0,
+      "weather_code": 0,
+      "wind_ms": 12.64,
+      "wind_dir_deg": 292.0,
+      "gust_ms": 17.19
+     },
+     {
+      "hour": 15,
+      "temp": 13.1,
+      "precip_prob": 14.0,
+      "weather_code": 0,
+      "wind_ms": 12.69,
+      "wind_dir_deg": 293.0,
+      "gust_ms": 17.19
+     },
+     {
+      "hour": 16,
+      "temp": 13.2,
+      "precip_prob": 14.0,
+      "weather_code": 1,
+      "wind_ms": 12.64,
+      "wind_dir_deg": 294.0,
+      "gust_ms": 17.31
+     },
+     {
+      "hour": 17,
+      "temp": 13.4,
+      "precip_prob": 13.0,
+      "weather_code": 1,
+      "wind_ms": 12.61,
+      "wind_dir_deg": 295.0,
+      "gust_ms": 17.39
+     },
+     {
+      "hour": 18,
+      "temp": 13.6,
+      "precip_prob": 12.0,
+      "weather_code": 2,
+      "wind_ms": 12.56,
+      "wind_dir_deg": 296.0,
+      "gust_ms": 17.5
+     },
+     {
+      "hour": 19,
+      "temp": 13.7,
+      "precip_prob": 11.0,
+      "weather_code": 2,
+      "wind_ms": 12.44,
+      "wind_dir_deg": 298.0,
+      "gust_ms": 17.61
+     },
+     {
+      "hour": 20,
+      "temp": 13.8,
+      "precip_prob": 9.0,
+      "weather_code": 3,
+      "wind_ms": 12.25,
+      "wind_dir_deg": 299.0,
+      "gust_ms": 17.61
+     },
+     {
+      "hour": 21,
+      "temp": 13.9,
+      "precip_prob": 8.0,
+      "weather_code": 3,
+      "wind_ms": 11.97,
+      "wind_dir_deg": 300.0,
+      "gust_ms": 17.61
+     },
+     {
+      "hour": 22,
+      "temp": 14.0,
+      "precip_prob": 7.0,
+      "weather_code": 3,
+      "wind_ms": 11.67,
+      "wind_dir_deg": 301.0,
+      "gust_ms": 17.5
+     },
+     {
+      "hour": 23,
+      "temp": 13.9,
+      "precip_prob": 5.0,
+      "weather_code": 3,
+      "wind_ms": 11.44,
+      "wind_dir_deg": 300.0,
+      "gust_ms": 17.31
+     }
+    ]
    },
-   "wave_max_m": null
+   "wave_max_m": null,
+   "wave_dir_deg": null,
+   "wave_period_s": null,
+   "sea_temp_c": 21.5
   },
   {
    "date": "2027-01-10",
@@ -2272,9 +4482,230 @@
     "weather_code": 51,
     "wind_max_ms": 11.1,
     "wind_gust_ms": 17.1,
-    "wind_dir_deg": 296
+    "wind_dir_deg": 296,
+    "hourly": [
+     {
+      "hour": 0,
+      "temp": 13.9,
+      "precip_prob": 4.0,
+      "weather_code": 2,
+      "wind_ms": 11.08,
+      "wind_dir_deg": 300.0,
+      "gust_ms": 17.11
+     },
+     {
+      "hour": 1,
+      "temp": 13.9,
+      "precip_prob": 3.0,
+      "weather_code": 2,
+      "wind_ms": 10.64,
+      "wind_dir_deg": 300.0,
+      "gust_ms": 16.81
+     },
+     {
+      "hour": 2,
+      "temp": 13.9,
+      "precip_prob": 2.0,
+      "weather_code": 1,
+      "wind_ms": 9.97,
+      "wind_dir_deg": 300.0,
+      "gust_ms": 16.5
+     },
+     {
+      "hour": 3,
+      "temp": 13.9,
+      "precip_prob": 2.0,
+      "weather_code": 1,
+      "wind_ms": 9.06,
+      "wind_dir_deg": 302.0,
+      "gust_ms": 16.11
+     },
+     {
+      "hour": 4,
+      "temp": 14.1,
+      "precip_prob": 2.0,
+      "weather_code": 1,
+      "wind_ms": 7.64,
+      "wind_dir_deg": 305.0,
+      "gust_ms": 15.61
+     },
+     {
+      "hour": 5,
+      "temp": 14.3,
+      "precip_prob": 3.0,
+      "weather_code": 1,
+      "wind_ms": 5.78,
+      "wind_dir_deg": 313.0,
+      "gust_ms": 15.0
+     },
+     {
+      "hour": 6,
+      "temp": 14.5,
+      "precip_prob": 4.0,
+      "weather_code": 1,
+      "wind_ms": 4.0,
+      "wind_dir_deg": 331.0,
+      "gust_ms": 14.31
+     },
+     {
+      "hour": 7,
+      "temp": 14.8,
+      "precip_prob": 5.0,
+      "weather_code": 2,
+      "wind_ms": 3.06,
+      "wind_dir_deg": 3.0,
+      "gust_ms": 13.61
+     },
+     {
+      "hour": 8,
+      "temp": 15.0,
+      "precip_prob": 6.0,
+      "weather_code": 2,
+      "wind_ms": 3.06,
+      "wind_dir_deg": 34.0,
+      "gust_ms": 13.0
+     },
+     {
+      "hour": 9,
+      "temp": 15.0,
+      "precip_prob": 8.0,
+      "weather_code": 2,
+      "wind_ms": 3.19,
+      "wind_dir_deg": 48.0,
+      "gust_ms": 12.39
+     },
+     {
+      "hour": 10,
+      "temp": 15.0,
+      "precip_prob": 10.0,
+      "weather_code": 51,
+      "wind_ms": 2.5,
+      "wind_dir_deg": 47.0,
+      "gust_ms": 11.81
+     },
+     {
+      "hour": 11,
+      "temp": 14.8,
+      "precip_prob": 13.0,
+      "weather_code": 51,
+      "wind_ms": 1.28,
+      "wind_dir_deg": 21.0,
+      "gust_ms": 11.19
+     },
+     {
+      "hour": 12,
+      "temp": 14.6,
+      "precip_prob": 15.0,
+      "weather_code": 51,
+      "wind_ms": 1.67,
+      "wind_dir_deg": 295.0,
+      "gust_ms": 10.5
+     },
+     {
+      "hour": 13,
+      "temp": 14.3,
+      "precip_prob": 17.0,
+      "weather_code": 51,
+      "wind_ms": 3.67,
+      "wind_dir_deg": 275.0,
+      "gust_ms": 10.0
+     },
+     {
+      "hour": 14,
+      "temp": 14.1,
+      "precip_prob": 19.0,
+      "weather_code": 51,
+      "wind_ms": 5.56,
+      "wind_dir_deg": 271.0,
+      "gust_ms": 9.69
+     },
+     {
+      "hour": 15,
+      "temp": 14.0,
+      "precip_prob": 20.0,
+      "weather_code": 51,
+      "wind_ms": 6.89,
+      "wind_dir_deg": 270.0,
+      "gust_ms": 9.61
+     },
+     {
+      "hour": 16,
+      "temp": 14.0,
+      "precip_prob": 20.0,
+      "weather_code": 51,
+      "wind_ms": 7.69,
+      "wind_dir_deg": 272.0,
+      "gust_ms": 9.89
+     },
+     {
+      "hour": 17,
+      "temp": 14.0,
+      "precip_prob": 19.0,
+      "weather_code": 51,
+      "wind_ms": 8.25,
+      "wind_dir_deg": 276.0,
+      "gust_ms": 10.5
+     },
+     {
+      "hour": 18,
+      "temp": 14.0,
+      "precip_prob": 18.0,
+      "weather_code": 51,
+      "wind_ms": 8.69,
+      "wind_dir_deg": 281.0,
+      "gust_ms": 11.31
+     },
+     {
+      "hour": 19,
+      "temp": 14.1,
+      "precip_prob": 17.0,
+      "weather_code": 51,
+      "wind_ms": 9.08,
+      "wind_dir_deg": 285.0,
+      "gust_ms": 12.11
+     },
+     {
+      "hour": 20,
+      "temp": 14.2,
+      "precip_prob": 16.0,
+      "weather_code": 51,
+      "wind_ms": 9.39,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 12.81
+     },
+     {
+      "hour": 21,
+      "temp": 14.3,
+      "precip_prob": 16.0,
+      "weather_code": 51,
+      "wind_ms": 9.61,
+      "wind_dir_deg": 289.0,
+      "gust_ms": 13.31
+     },
+     {
+      "hour": 22,
+      "temp": 14.4,
+      "precip_prob": 18.0,
+      "weather_code": 2,
+      "wind_ms": 9.69,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 13.5
+     },
+     {
+      "hour": 23,
+      "temp": 14.6,
+      "precip_prob": 20.0,
+      "weather_code": 2,
+      "wind_ms": 9.58,
+      "wind_dir_deg": 285.0,
+      "gust_ms": 13.61
+     }
+    ]
    },
-   "wave_max_m": null
+   "wave_max_m": null,
+   "wave_dir_deg": null,
+   "wave_period_s": null,
+   "sea_temp_c": null
   },
   {
    "date": "2027-01-11",
@@ -2481,9 +4912,230 @@
     "weather_code": 53,
     "wind_max_ms": 14.6,
     "wind_gust_ms": 20.9,
-    "wind_dir_deg": 262
+    "wind_dir_deg": 262,
+    "hourly": [
+     {
+      "hour": 0,
+      "temp": 14.8,
+      "precip_prob": 23.0,
+      "weather_code": 2,
+      "wind_ms": 9.42,
+      "wind_dir_deg": 282.0,
+      "gust_ms": 13.5
+     },
+     {
+      "hour": 1,
+      "temp": 15.0,
+      "precip_prob": 26.0,
+      "weather_code": 2,
+      "wind_ms": 9.22,
+      "wind_dir_deg": 278.0,
+      "gust_ms": 13.39
+     },
+     {
+      "hour": 2,
+      "temp": 15.1,
+      "precip_prob": 29.0,
+      "weather_code": 2,
+      "wind_ms": 9.14,
+      "wind_dir_deg": 274.0,
+      "gust_ms": 13.31
+     },
+     {
+      "hour": 3,
+      "temp": 15.3,
+      "precip_prob": 31.0,
+      "weather_code": 2,
+      "wind_ms": 9.0,
+      "wind_dir_deg": 273.0,
+      "gust_ms": 13.31
+     },
+     {
+      "hour": 4,
+      "temp": 15.4,
+      "precip_prob": 33.0,
+      "weather_code": 1,
+      "wind_ms": 8.86,
+      "wind_dir_deg": 273.0,
+      "gust_ms": 13.31
+     },
+     {
+      "hour": 5,
+      "temp": 15.4,
+      "precip_prob": 34.0,
+      "weather_code": 1,
+      "wind_ms": 8.67,
+      "wind_dir_deg": 274.0,
+      "gust_ms": 13.31
+     },
+     {
+      "hour": 6,
+      "temp": 15.4,
+      "precip_prob": 35.0,
+      "weather_code": 1,
+      "wind_ms": 8.47,
+      "wind_dir_deg": 277.0,
+      "gust_ms": 13.19
+     },
+     {
+      "hour": 7,
+      "temp": 15.4,
+      "precip_prob": 36.0,
+      "weather_code": 0,
+      "wind_ms": 8.25,
+      "wind_dir_deg": 279.0,
+      "gust_ms": 13.19
+     },
+     {
+      "hour": 8,
+      "temp": 15.5,
+      "precip_prob": 36.0,
+      "weather_code": 0,
+      "wind_ms": 8.14,
+      "wind_dir_deg": 281.0,
+      "gust_ms": 13.19
+     },
+     {
+      "hour": 9,
+      "temp": 15.6,
+      "precip_prob": 35.0,
+      "weather_code": 0,
+      "wind_ms": 8.14,
+      "wind_dir_deg": 281.0,
+      "gust_ms": 13.19
+     },
+     {
+      "hour": 10,
+      "temp": 15.8,
+      "precip_prob": 33.0,
+      "weather_code": 0,
+      "wind_ms": 8.19,
+      "wind_dir_deg": 278.0,
+      "gust_ms": 13.19
+     },
+     {
+      "hour": 11,
+      "temp": 16.0,
+      "precip_prob": 30.0,
+      "weather_code": 0,
+      "wind_ms": 8.33,
+      "wind_dir_deg": 274.0,
+      "gust_ms": 13.0
+     },
+     {
+      "hour": 12,
+      "temp": 16.3,
+      "precip_prob": 27.0,
+      "weather_code": 0,
+      "wind_ms": 8.61,
+      "wind_dir_deg": 270.0,
+      "gust_ms": 12.89
+     },
+     {
+      "hour": 13,
+      "temp": 16.5,
+      "precip_prob": 24.0,
+      "weather_code": 0,
+      "wind_ms": 8.97,
+      "wind_dir_deg": 265.0,
+      "gust_ms": 12.89
+     },
+     {
+      "hour": 14,
+      "temp": 16.7,
+      "precip_prob": 20.0,
+      "weather_code": 0,
+      "wind_ms": 9.47,
+      "wind_dir_deg": 261.0,
+      "gust_ms": 13.11
+     },
+     {
+      "hour": 15,
+      "temp": 16.9,
+      "precip_prob": 18.0,
+      "weather_code": 0,
+      "wind_ms": 10.0,
+      "wind_dir_deg": 257.0,
+      "gust_ms": 13.5
+     },
+     {
+      "hour": 16,
+      "temp": 16.9,
+      "precip_prob": 18.0,
+      "weather_code": 53,
+      "wind_ms": 10.69,
+      "wind_dir_deg": 253.0,
+      "gust_ms": 14.31
+     },
+     {
+      "hour": 17,
+      "temp": 16.8,
+      "precip_prob": 18.0,
+      "weather_code": 53,
+      "wind_ms": 11.58,
+      "wind_dir_deg": 250.0,
+      "gust_ms": 15.5
+     },
+     {
+      "hour": 18,
+      "temp": 16.7,
+      "precip_prob": 19.0,
+      "weather_code": 53,
+      "wind_ms": 12.61,
+      "wind_dir_deg": 246.0,
+      "gust_ms": 16.89
+     },
+     {
+      "hour": 19,
+      "temp": 16.6,
+      "precip_prob": 20.0,
+      "weather_code": 53,
+      "wind_ms": 13.56,
+      "wind_dir_deg": 244.0,
+      "gust_ms": 18.31
+     },
+     {
+      "hour": 20,
+      "temp": 16.5,
+      "precip_prob": 21.0,
+      "weather_code": 53,
+      "wind_ms": 14.28,
+      "wind_dir_deg": 243.0,
+      "gust_ms": 19.5
+     },
+     {
+      "hour": 21,
+      "temp": 16.5,
+      "precip_prob": 22.0,
+      "weather_code": 53,
+      "wind_ms": 14.61,
+      "wind_dir_deg": 244.0,
+      "gust_ms": 20.31
+     },
+     {
+      "hour": 22,
+      "temp": 16.7,
+      "precip_prob": 23.0,
+      "weather_code": 53,
+      "wind_ms": 14.58,
+      "wind_dir_deg": 248.0,
+      "gust_ms": 20.69
+     },
+     {
+      "hour": 23,
+      "temp": 17.0,
+      "precip_prob": 24.0,
+      "weather_code": 53,
+      "wind_ms": 14.39,
+      "wind_dir_deg": 254.0,
+      "gust_ms": 20.89
+     }
+    ]
    },
-   "wave_max_m": null
+   "wave_max_m": null,
+   "wave_dir_deg": null,
+   "wave_period_s": null,
+   "sea_temp_c": null
   },
   {
    "date": "2027-01-12",
@@ -2690,9 +5342,230 @@
     "weather_code": 53,
     "wind_max_ms": 14.4,
     "wind_gust_ms": 20.9,
-    "wind_dir_deg": 297
+    "wind_dir_deg": 297,
+    "hourly": [
+     {
+      "hour": 0,
+      "temp": 17.4,
+      "precip_prob": 25.0,
+      "weather_code": 53,
+      "wind_ms": 14.22,
+      "wind_dir_deg": 261.0,
+      "gust_ms": 20.89
+     },
+     {
+      "hour": 1,
+      "temp": 17.8,
+      "precip_prob": 26.0,
+      "weather_code": 53,
+      "wind_ms": 14.19,
+      "wind_dir_deg": 269.0,
+      "gust_ms": 20.81
+     },
+     {
+      "hour": 2,
+      "temp": 18.0,
+      "precip_prob": 27.0,
+      "weather_code": 53,
+      "wind_ms": 14.31,
+      "wind_dir_deg": 277.0,
+      "gust_ms": 20.69
+     },
+     {
+      "hour": 3,
+      "temp": 18.0,
+      "precip_prob": 29.0,
+      "weather_code": 53,
+      "wind_ms": 14.42,
+      "wind_dir_deg": 283.0,
+      "gust_ms": 20.61
+     },
+     {
+      "hour": 4,
+      "temp": 17.7,
+      "precip_prob": 31.0,
+      "weather_code": 0,
+      "wind_ms": 14.33,
+      "wind_dir_deg": 288.0,
+      "gust_ms": 20.61
+     },
+     {
+      "hour": 5,
+      "temp": 17.2,
+      "precip_prob": 34.0,
+      "weather_code": 0,
+      "wind_ms": 14.11,
+      "wind_dir_deg": 293.0,
+      "gust_ms": 20.61
+     },
+     {
+      "hour": 6,
+      "temp": 16.5,
+      "precip_prob": 36.0,
+      "weather_code": 0,
+      "wind_ms": 13.83,
+      "wind_dir_deg": 298.0,
+      "gust_ms": 20.61
+     },
+     {
+      "hour": 7,
+      "temp": 15.8,
+      "precip_prob": 38.0,
+      "weather_code": 0,
+      "wind_ms": 13.53,
+      "wind_dir_deg": 303.0,
+      "gust_ms": 20.5
+     },
+     {
+      "hour": 8,
+      "temp": 15.2,
+      "precip_prob": 40.0,
+      "weather_code": 0,
+      "wind_ms": 13.36,
+      "wind_dir_deg": 306.0,
+      "gust_ms": 20.39
+     },
+     {
+      "hour": 9,
+      "temp": 14.7,
+      "precip_prob": 41.0,
+      "weather_code": 0,
+      "wind_ms": 13.22,
+      "wind_dir_deg": 309.0,
+      "gust_ms": 20.19
+     },
+     {
+      "hour": 10,
+      "temp": 14.4,
+      "precip_prob": 41.0,
+      "weather_code": 0,
+      "wind_ms": 13.14,
+      "wind_dir_deg": 309.0,
+      "gust_ms": 19.89
+     },
+     {
+      "hour": 11,
+      "temp": 14.1,
+      "precip_prob": 41.0,
+      "weather_code": 0,
+      "wind_ms": 13.08,
+      "wind_dir_deg": 308.0,
+      "gust_ms": 19.5
+     },
+     {
+      "hour": 12,
+      "temp": 13.9,
+      "precip_prob": 40.0,
+      "weather_code": 0,
+      "wind_ms": 12.94,
+      "wind_dir_deg": 306.0,
+      "gust_ms": 19.11
+     },
+     {
+      "hour": 13,
+      "temp": 13.8,
+      "precip_prob": 39.0,
+      "weather_code": 0,
+      "wind_ms": 12.75,
+      "wind_dir_deg": 303.0,
+      "gust_ms": 18.69
+     },
+     {
+      "hour": 14,
+      "temp": 13.6,
+      "precip_prob": 38.0,
+      "weather_code": 0,
+      "wind_ms": 12.56,
+      "wind_dir_deg": 301.0,
+      "gust_ms": 18.31
+     },
+     {
+      "hour": 15,
+      "temp": 13.5,
+      "precip_prob": 37.0,
+      "weather_code": 0,
+      "wind_ms": 12.17,
+      "wind_dir_deg": 299.0,
+      "gust_ms": 17.89
+     },
+     {
+      "hour": 16,
+      "temp": 13.4,
+      "precip_prob": 37.0,
+      "weather_code": 0,
+      "wind_ms": 11.61,
+      "wind_dir_deg": 299.0,
+      "gust_ms": 17.61
+     },
+     {
+      "hour": 17,
+      "temp": 13.4,
+      "precip_prob": 38.0,
+      "weather_code": 0,
+      "wind_ms": 10.94,
+      "wind_dir_deg": 299.0,
+      "gust_ms": 17.5
+     },
+     {
+      "hour": 18,
+      "temp": 13.3,
+      "precip_prob": 39.0,
+      "weather_code": 0,
+      "wind_ms": 10.17,
+      "wind_dir_deg": 300.0,
+      "gust_ms": 17.31
+     },
+     {
+      "hour": 19,
+      "temp": 13.3,
+      "precip_prob": 40.0,
+      "weather_code": 0,
+      "wind_ms": 9.31,
+      "wind_dir_deg": 301.0,
+      "gust_ms": 17.11
+     },
+     {
+      "hour": 20,
+      "temp": 13.3,
+      "precip_prob": 41.0,
+      "weather_code": 1,
+      "wind_ms": 8.39,
+      "wind_dir_deg": 303.0,
+      "gust_ms": 16.89
+     },
+     {
+      "hour": 21,
+      "temp": 13.3,
+      "precip_prob": 41.0,
+      "weather_code": 1,
+      "wind_ms": 7.33,
+      "wind_dir_deg": 306.0,
+      "gust_ms": 16.39
+     },
+     {
+      "hour": 22,
+      "temp": 13.4,
+      "precip_prob": 40.0,
+      "weather_code": 1,
+      "wind_ms": 6.11,
+      "wind_dir_deg": 313.0,
+      "gust_ms": 15.69
+     },
+     {
+      "hour": 23,
+      "temp": 13.4,
+      "precip_prob": 39.0,
+      "weather_code": 1,
+      "wind_ms": 4.83,
+      "wind_dir_deg": 325.0,
+      "gust_ms": 14.89
+     }
+    ]
    },
-   "wave_max_m": null
+   "wave_max_m": null,
+   "wave_dir_deg": null,
+   "wave_period_s": null,
+   "sea_temp_c": null
   },
   {
    "date": "2027-01-13",
@@ -2899,9 +5772,230 @@
     "weather_code": 1,
     "wind_max_ms": 7.5,
     "wind_gust_ms": 14.0,
-    "wind_dir_deg": 273
+    "wind_dir_deg": 273,
+    "hourly": [
+     {
+      "hour": 0,
+      "temp": 13.5,
+      "precip_prob": 38.0,
+      "weather_code": 1,
+      "wind_ms": 3.92,
+      "wind_dir_deg": 346.0,
+      "gust_ms": 14.0
+     },
+     {
+      "hour": 1,
+      "temp": 13.7,
+      "precip_prob": 36.0,
+      "weather_code": 1,
+      "wind_ms": 3.67,
+      "wind_dir_deg": 12.0,
+      "gust_ms": 13.0
+     },
+     {
+      "hour": 2,
+      "temp": 13.8,
+      "precip_prob": 35.0,
+      "weather_code": 1,
+      "wind_ms": 3.94,
+      "wind_dir_deg": 32.0,
+      "gust_ms": 12.11
+     },
+     {
+      "hour": 3,
+      "temp": 13.9,
+      "precip_prob": 33.0,
+      "weather_code": 1,
+      "wind_ms": 4.17,
+      "wind_dir_deg": 43.0,
+      "gust_ms": 11.19
+     },
+     {
+      "hour": 4,
+      "temp": 14.0,
+      "precip_prob": 32.0,
+      "weather_code": 1,
+      "wind_ms": 3.89,
+      "wind_dir_deg": 47.0,
+      "gust_ms": 10.31
+     },
+     {
+      "hour": 5,
+      "temp": 14.1,
+      "precip_prob": 31.0,
+      "weather_code": 1,
+      "wind_ms": 3.14,
+      "wind_dir_deg": 48.0,
+      "gust_ms": 9.31
+     },
+     {
+      "hour": 6,
+      "temp": 14.3,
+      "precip_prob": 30.0,
+      "weather_code": 1,
+      "wind_ms": 2.11,
+      "wind_dir_deg": 43.0,
+      "gust_ms": 8.31
+     },
+     {
+      "hour": 7,
+      "temp": 14.4,
+      "precip_prob": 29.0,
+      "weather_code": 1,
+      "wind_ms": 1.0,
+      "wind_dir_deg": 20.0,
+      "gust_ms": 7.39
+     },
+     {
+      "hour": 8,
+      "temp": 14.5,
+      "precip_prob": 29.0,
+      "weather_code": 0,
+      "wind_ms": 0.92,
+      "wind_dir_deg": 299.0,
+      "gust_ms": 6.81
+     },
+     {
+      "hour": 9,
+      "temp": 14.5,
+      "precip_prob": 29.0,
+      "weather_code": 0,
+      "wind_ms": 1.75,
+      "wind_dir_deg": 273.0,
+      "gust_ms": 6.5
+     },
+     {
+      "hour": 10,
+      "temp": 14.5,
+      "precip_prob": 29.0,
+      "weather_code": 0,
+      "wind_ms": 2.69,
+      "wind_dir_deg": 268.0,
+      "gust_ms": 6.69
+     },
+     {
+      "hour": 11,
+      "temp": 14.4,
+      "precip_prob": 30.0,
+      "weather_code": 0,
+      "wind_ms": 3.75,
+      "wind_dir_deg": 267.0,
+      "gust_ms": 7.31
+     },
+     {
+      "hour": 12,
+      "temp": 14.3,
+      "precip_prob": 31.0,
+      "weather_code": 0,
+      "wind_ms": 4.81,
+      "wind_dir_deg": 268.0,
+      "gust_ms": 8.11
+     },
+     {
+      "hour": 13,
+      "temp": 14.2,
+      "precip_prob": 32.0,
+      "weather_code": 0,
+      "wind_ms": 5.81,
+      "wind_dir_deg": 268.0,
+      "gust_ms": 8.89
+     },
+     {
+      "hour": 14,
+      "temp": 14.1,
+      "precip_prob": 32.0,
+      "weather_code": 0,
+      "wind_ms": 6.67,
+      "wind_dir_deg": 267.0,
+      "gust_ms": 9.69
+     },
+     {
+      "hour": 15,
+      "temp": 14.1,
+      "precip_prob": 33.0,
+      "weather_code": 0,
+      "wind_ms": 7.22,
+      "wind_dir_deg": 266.0,
+      "gust_ms": 10.19
+     },
+     {
+      "hour": 16,
+      "temp": 14.1,
+      "precip_prob": 34.0,
+      "weather_code": 0,
+      "wind_ms": 7.47,
+      "wind_dir_deg": 265.0,
+      "gust_ms": 10.39
+     },
+     {
+      "hour": 17,
+      "temp": 14.1,
+      "precip_prob": 34.0,
+      "weather_code": 0,
+      "wind_ms": 7.47,
+      "wind_dir_deg": 262.0,
+      "gust_ms": 10.39
+     },
+     {
+      "hour": 18,
+      "temp": 14.1,
+      "precip_prob": 35.0,
+      "weather_code": 0,
+      "wind_ms": 7.33,
+      "wind_dir_deg": 259.0,
+      "gust_ms": 10.31
+     },
+     {
+      "hour": 19,
+      "temp": 14.2,
+      "precip_prob": 35.0,
+      "weather_code": 0,
+      "wind_ms": 7.19,
+      "wind_dir_deg": 255.0,
+      "gust_ms": 10.19
+     },
+     {
+      "hour": 20,
+      "temp": 14.3,
+      "precip_prob": 35.0,
+      "weather_code": 0,
+      "wind_ms": 7.06,
+      "wind_dir_deg": 251.0,
+      "gust_ms": 10.11
+     },
+     {
+      "hour": 21,
+      "temp": 14.5,
+      "precip_prob": 35.0,
+      "weather_code": 1,
+      "wind_ms": 7.08,
+      "wind_dir_deg": 248.0,
+      "gust_ms": 10.11
+     },
+     {
+      "hour": 22,
+      "temp": 14.7,
+      "precip_prob": 34.0,
+      "weather_code": 1,
+      "wind_ms": 7.22,
+      "wind_dir_deg": 244.0,
+      "gust_ms": 10.19
+     },
+     {
+      "hour": 23,
+      "temp": 15.0,
+      "precip_prob": 32.0,
+      "weather_code": 1,
+      "wind_ms": 7.36,
+      "wind_dir_deg": 241.0,
+      "gust_ms": 10.31
+     }
+    ]
    },
-   "wave_max_m": null
+   "wave_max_m": null,
+   "wave_dir_deg": null,
+   "wave_period_s": null,
+   "sea_temp_c": null
   },
   {
    "date": "2027-01-14",
@@ -3108,9 +6202,230 @@
     "weather_code": 53,
     "wind_max_ms": 18.3,
     "wind_gust_ms": 22.7,
-    "wind_dir_deg": 235
+    "wind_dir_deg": 235,
+    "hourly": [
+     {
+      "hour": 0,
+      "temp": 15.3,
+      "precip_prob": 31.0,
+      "weather_code": 2,
+      "wind_ms": 7.61,
+      "wind_dir_deg": 238.0,
+      "gust_ms": 10.5
+     },
+     {
+      "hour": 1,
+      "temp": 15.7,
+      "precip_prob": 29.0,
+      "weather_code": 2,
+      "wind_ms": 7.86,
+      "wind_dir_deg": 235.0,
+      "gust_ms": 10.69
+     },
+     {
+      "hour": 2,
+      "temp": 16.1,
+      "precip_prob": 28.0,
+      "weather_code": 2,
+      "wind_ms": 8.19,
+      "wind_dir_deg": 232.0,
+      "gust_ms": 11.11
+     },
+     {
+      "hour": 3,
+      "temp": 16.4,
+      "precip_prob": 27.0,
+      "weather_code": 3,
+      "wind_ms": 8.56,
+      "wind_dir_deg": 229.0,
+      "gust_ms": 11.5
+     },
+     {
+      "hour": 4,
+      "temp": 16.7,
+      "precip_prob": 27.0,
+      "weather_code": 3,
+      "wind_ms": 8.97,
+      "wind_dir_deg": 226.0,
+      "gust_ms": 12.11
+     },
+     {
+      "hour": 5,
+      "temp": 17.0,
+      "precip_prob": 29.0,
+      "weather_code": 3,
+      "wind_ms": 9.44,
+      "wind_dir_deg": 223.0,
+      "gust_ms": 12.69
+     },
+     {
+      "hour": 6,
+      "temp": 17.3,
+      "precip_prob": 30.0,
+      "weather_code": 3,
+      "wind_ms": 10.0,
+      "wind_dir_deg": 220.0,
+      "gust_ms": 13.5
+     },
+     {
+      "hour": 7,
+      "temp": 17.5,
+      "precip_prob": 32.0,
+      "weather_code": 3,
+      "wind_ms": 10.61,
+      "wind_dir_deg": 217.0,
+      "gust_ms": 14.31
+     },
+     {
+      "hour": 8,
+      "temp": 17.8,
+      "precip_prob": 34.0,
+      "weather_code": 3,
+      "wind_ms": 11.22,
+      "wind_dir_deg": 215.0,
+      "gust_ms": 15.11
+     },
+     {
+      "hour": 9,
+      "temp": 18.1,
+      "precip_prob": 35.0,
+      "weather_code": 3,
+      "wind_ms": 11.86,
+      "wind_dir_deg": 214.0,
+      "gust_ms": 16.0
+     },
+     {
+      "hour": 10,
+      "temp": 18.3,
+      "precip_prob": 36.0,
+      "weather_code": 51,
+      "wind_ms": 12.56,
+      "wind_dir_deg": 214.0,
+      "gust_ms": 16.89
+     },
+     {
+      "hour": 11,
+      "temp": 18.6,
+      "precip_prob": 36.0,
+      "weather_code": 51,
+      "wind_ms": 13.28,
+      "wind_dir_deg": 214.0,
+      "gust_ms": 18.0
+     },
+     {
+      "hour": 12,
+      "temp": 18.8,
+      "precip_prob": 36.0,
+      "weather_code": 51,
+      "wind_ms": 14.06,
+      "wind_dir_deg": 214.0,
+      "gust_ms": 19.11
+     },
+     {
+      "hour": 13,
+      "temp": 19.0,
+      "precip_prob": 36.0,
+      "weather_code": 51,
+      "wind_ms": 14.78,
+      "wind_dir_deg": 215.0,
+      "gust_ms": 20.19
+     },
+     {
+      "hour": 14,
+      "temp": 19.2,
+      "precip_prob": 37.0,
+      "weather_code": 51,
+      "wind_ms": 15.39,
+      "wind_dir_deg": 216.0,
+      "gust_ms": 21.11
+     },
+     {
+      "hour": 15,
+      "temp": 19.3,
+      "precip_prob": 37.0,
+      "weather_code": 51,
+      "wind_ms": 15.78,
+      "wind_dir_deg": 218.0,
+      "gust_ms": 21.81
+     },
+     {
+      "hour": 16,
+      "temp": 19.5,
+      "precip_prob": 37.0,
+      "weather_code": 53,
+      "wind_ms": 16.0,
+      "wind_dir_deg": 220.0,
+      "gust_ms": 22.31
+     },
+     {
+      "hour": 17,
+      "temp": 19.6,
+      "precip_prob": 38.0,
+      "weather_code": 53,
+      "wind_ms": 16.06,
+      "wind_dir_deg": 223.0,
+      "gust_ms": 22.5
+     },
+     {
+      "hour": 18,
+      "temp": 19.6,
+      "precip_prob": 38.0,
+      "weather_code": 53,
+      "wind_ms": 16.08,
+      "wind_dir_deg": 226.0,
+      "gust_ms": 22.69
+     },
+     {
+      "hour": 19,
+      "temp": 17.4,
+      "precip_prob": 37.0,
+      "weather_code": 53,
+      "wind_ms": 16.22,
+      "wind_dir_deg": 245.0,
+      "gust_ms": 21.69
+     },
+     {
+      "hour": 20,
+      "temp": 14.6,
+      "precip_prob": 37.0,
+      "weather_code": 53,
+      "wind_ms": 16.89,
+      "wind_dir_deg": 264.0,
+      "gust_ms": 21.14
+     },
+     {
+      "hour": 21,
+      "temp": 11.5,
+      "precip_prob": 36.0,
+      "weather_code": 53,
+      "wind_ms": 17.81,
+      "wind_dir_deg": 283.0,
+      "gust_ms": 20.69
+     },
+     {
+      "hour": 22,
+      "temp": 8.4,
+      "precip_prob": 36.0,
+      "weather_code": 3,
+      "wind_ms": 18.28,
+      "wind_dir_deg": 300.0,
+      "gust_ms": 19.61
+     },
+     {
+      "hour": 23,
+      "temp": 8.1,
+      "precip_prob": 38.0,
+      "weather_code": 3,
+      "wind_ms": 17.75,
+      "wind_dir_deg": 300.0,
+      "gust_ms": 18.81
+     }
+    ]
    },
-   "wave_max_m": null
+   "wave_max_m": null,
+   "wave_dir_deg": null,
+   "wave_period_s": null,
+   "sea_temp_c": null
   },
   {
    "date": "2027-01-15",
@@ -3317,9 +6632,230 @@
     "weather_code": 85,
     "wind_max_ms": 20.2,
     "wind_gust_ms": 22.6,
-    "wind_dir_deg": 317
+    "wind_dir_deg": 317,
+    "hourly": [
+     {
+      "hour": 0,
+      "temp": 7.8,
+      "precip_prob": 39.0,
+      "weather_code": 3,
+      "wind_ms": 17.17,
+      "wind_dir_deg": 300.0,
+      "gust_ms": 18.11
+     },
+     {
+      "hour": 1,
+      "temp": 7.3,
+      "precip_prob": 40.0,
+      "weather_code": 85,
+      "wind_ms": 16.61,
+      "wind_dir_deg": 300.0,
+      "gust_ms": 17.81
+     },
+     {
+      "hour": 2,
+      "temp": 6.7,
+      "precip_prob": 42.0,
+      "weather_code": 85,
+      "wind_ms": 16.11,
+      "wind_dir_deg": 299.0,
+      "gust_ms": 17.69
+     },
+     {
+      "hour": 3,
+      "temp": 6.3,
+      "precip_prob": 42.0,
+      "weather_code": 85,
+      "wind_ms": 15.97,
+      "wind_dir_deg": 299.0,
+      "gust_ms": 17.89
+     },
+     {
+      "hour": 4,
+      "temp": 6.3,
+      "precip_prob": 41.0,
+      "weather_code": 85,
+      "wind_ms": 16.44,
+      "wind_dir_deg": 300.0,
+      "gust_ms": 18.39
+     },
+     {
+      "hour": 5,
+      "temp": 6.6,
+      "precip_prob": 40.0,
+      "weather_code": 85,
+      "wind_ms": 17.31,
+      "wind_dir_deg": 302.0,
+      "gust_ms": 19.11
+     },
+     {
+      "hour": 6,
+      "temp": 6.9,
+      "precip_prob": 38.0,
+      "weather_code": 85,
+      "wind_ms": 18.17,
+      "wind_dir_deg": 304.0,
+      "gust_ms": 19.89
+     },
+     {
+      "hour": 7,
+      "temp": 7.0,
+      "precip_prob": 37.0,
+      "weather_code": 85,
+      "wind_ms": 18.86,
+      "wind_dir_deg": 304.0,
+      "gust_ms": 20.69
+     },
+     {
+      "hour": 8,
+      "temp": 7.0,
+      "precip_prob": 35.0,
+      "weather_code": 85,
+      "wind_ms": 19.53,
+      "wind_dir_deg": 304.0,
+      "gust_ms": 21.5
+     },
+     {
+      "hour": 9,
+      "temp": 7.0,
+      "precip_prob": 35.0,
+      "weather_code": 85,
+      "wind_ms": 19.94,
+      "wind_dir_deg": 304.0,
+      "gust_ms": 22.11
+     },
+     {
+      "hour": 10,
+      "temp": 6.8,
+      "precip_prob": 36.0,
+      "weather_code": 3,
+      "wind_ms": 20.17,
+      "wind_dir_deg": 305.0,
+      "gust_ms": 22.5
+     },
+     {
+      "hour": 11,
+      "temp": 6.6,
+      "precip_prob": 38.0,
+      "weather_code": 3,
+      "wind_ms": 20.17,
+      "wind_dir_deg": 307.0,
+      "gust_ms": 22.61
+     },
+     {
+      "hour": 12,
+      "temp": 6.4,
+      "precip_prob": 40.0,
+      "weather_code": 3,
+      "wind_ms": 19.72,
+      "wind_dir_deg": 309.0,
+      "gust_ms": 22.31
+     },
+     {
+      "hour": 13,
+      "temp": 6.6,
+      "precip_prob": 42.0,
+      "weather_code": 3,
+      "wind_ms": 18.69,
+      "wind_dir_deg": 312.0,
+      "gust_ms": 21.5
+     },
+     {
+      "hour": 14,
+      "temp": 6.8,
+      "precip_prob": 44.0,
+      "weather_code": 3,
+      "wind_ms": 17.25,
+      "wind_dir_deg": 315.0,
+      "gust_ms": 20.11
+     },
+     {
+      "hour": 15,
+      "temp": 7.0,
+      "precip_prob": 45.0,
+      "weather_code": 3,
+      "wind_ms": 15.28,
+      "wind_dir_deg": 321.0,
+      "gust_ms": 18.11
+     },
+     {
+      "hour": 16,
+      "temp": 6.8,
+      "precip_prob": 45.0,
+      "weather_code": 51,
+      "wind_ms": 12.31,
+      "wind_dir_deg": 330.0,
+      "gust_ms": 14.69
+     },
+     {
+      "hour": 17,
+      "temp": 6.6,
+      "precip_prob": 45.0,
+      "weather_code": 51,
+      "wind_ms": 9.42,
+      "wind_dir_deg": 348.0,
+      "gust_ms": 10.69
+     },
+     {
+      "hour": 18,
+      "temp": 6.3,
+      "precip_prob": 44.0,
+      "weather_code": 51,
+      "wind_ms": 8.28,
+      "wind_dir_deg": 8.0,
+      "gust_ms": 7.81
+     },
+     {
+      "hour": 19,
+      "temp": 6.2,
+      "precip_prob": 43.0,
+      "weather_code": 3,
+      "wind_ms": 8.83,
+      "wind_dir_deg": 18.0,
+      "gust_ms": 7.31
+     },
+     {
+      "hour": 20,
+      "temp": 6.1,
+      "precip_prob": 42.0,
+      "weather_code": 3,
+      "wind_ms": 9.72,
+      "wind_dir_deg": 20.0,
+      "gust_ms": 8.0
+     },
+     {
+      "hour": 21,
+      "temp": 6.1,
+      "precip_prob": 42.0,
+      "weather_code": 3,
+      "wind_ms": 10.0,
+      "wind_dir_deg": 22.0,
+      "gust_ms": 8.31
+     },
+     {
+      "hour": 22,
+      "temp": 6.2,
+      "precip_prob": 43.0,
+      "weather_code": 3,
+      "wind_ms": 9.17,
+      "wind_dir_deg": 24.0,
+      "gust_ms": 7.5
+     },
+     {
+      "hour": 23,
+      "temp": 6.4,
+      "precip_prob": 45.0,
+      "weather_code": 3,
+      "wind_ms": 7.64,
+      "wind_dir_deg": 26.0,
+      "gust_ms": 6.39
+     }
+    ]
    },
-   "wave_max_m": null
+   "wave_max_m": null,
+   "wave_dir_deg": null,
+   "wave_period_s": null,
+   "sea_temp_c": null
   }
  ]
 }

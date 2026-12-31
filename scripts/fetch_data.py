@@ -96,9 +96,22 @@ def fetch_weather():
         f"https://api.open-meteo.com/v1/forecast?latitude={LAT}&longitude={LON}"
         "&daily=sunrise,sunset,temperature_2m_max,temperature_2m_min,precipitation_probability_max,"
         "weather_code,wind_speed_10m_max,wind_gusts_10m_max,wind_direction_10m_dominant"
+        "&hourly=temperature_2m,precipitation_probability,weather_code,wind_speed_10m,wind_direction_10m,wind_gusts_10m"
         f"&forecast_days={DAYS}&timezone=Asia%2FTokyo"
     )
-    d = json.loads(fetch(url))["daily"]
+    j = json.loads(fetch(url)); d = j["daily"]; h = j.get("hourly", {})
+    hourly = {}
+    for i, t in enumerate(h.get("time", [])):
+        date, hh = t[:10], int(t[11:13])
+        def hv(k, div=1):
+            v = h.get(k, [None]*len(h["time"]))[i]
+            return round(v/div, 2) if v is not None else None
+        hourly.setdefault(date, []).append({
+            "hour": hh, "temp": hv("temperature_2m"),
+            "precip_prob": hv("precipitation_probability"),
+            "weather_code": h.get("weather_code", [None]*len(h["time"]))[i],
+            "wind_ms": hv("wind_speed_10m", 3.6), "wind_dir_deg": hv("wind_direction_10m"),
+            "gust_ms": hv("wind_gusts_10m", 3.6)})
     out = {}
     for i, date in enumerate(d["time"]):
         out[date] = {
@@ -109,6 +122,7 @@ def fetch_weather():
             "wind_max_ms": round(d["wind_speed_10m_max"][i] / 3.6, 1) if d["wind_speed_10m_max"][i] is not None else None,
             "wind_gust_ms": round(d["wind_gusts_10m_max"][i] / 3.6, 1) if d.get("wind_gusts_10m_max") and d["wind_gusts_10m_max"][i] is not None else None,
             "wind_dir_deg": d["wind_direction_10m_dominant"][i],
+            "hourly": hourly.get(date, []),
         }
     return out
 
@@ -116,10 +130,26 @@ def fetch_weather():
 def fetch_waves():
     url = (
         f"https://marine-api.open-meteo.com/v1/marine?latitude={LAT}&longitude={LON}"
-        f"&daily=wave_height_max&forecast_days={min(DAYS, 16)}&timezone=Asia%2FTokyo"
+        "&daily=wave_height_max,wave_direction_dominant,wave_period_max"
+        "&hourly=sea_surface_temperature"
+        f"&forecast_days={min(DAYS, 16)}&timezone=Asia%2FTokyo"
     )
-    d = json.loads(fetch(url))["daily"]
-    return {date: d["wave_height_max"][i] for i, date in enumerate(d["time"])}
+    j = json.loads(fetch(url)); d = j["daily"]; h = j.get("hourly", {})
+    sea = {}
+    for i, t in enumerate(h.get("time", [])):
+        v = h.get("sea_surface_temperature", [None]*len(h["time"]))[i]
+        if v is not None:
+            sea.setdefault(t[:10], []).append(v)
+    out = {}
+    for i, date in enumerate(d["time"]):
+        def dv(k):
+            a = d.get(k) or [None]*len(d["time"]); return a[i]
+        vals = sea.get(date, [])
+        out[date] = {"wave_max_m": dv("wave_height_max"),
+                     "wave_dir_deg": dv("wave_direction_dominant"),
+                     "wave_period_s": dv("wave_period_max"),
+                     "sea_temp_c": round(sum(vals)/len(vals), 1) if vals else None}
+    return out
 
 
 def main():
@@ -155,7 +185,15 @@ def main():
         day["tide"] = {p: (tides[p].get(date) if tides else old.get("tide", {}).get(p)) for p in
                        ("kaminato", "sokodo", "aigae", "yaene")}
         day["weather"] = (weather or {}).get(date) or old.get("weather")
-        day["wave_max_m"] = (waves or {}).get(date, old.get("wave_max_m"))
+        wv = (waves or {}).get(date)
+        if isinstance(wv, dict):
+            day.update(wv)
+            for k in ("wave_max_m", "wave_dir_deg", "wave_period_s", "sea_temp_c"):
+                if day.get(k) is None:
+                    day[k] = old.get(k)
+        else:
+            for k in ("wave_max_m", "wave_dir_deg", "wave_period_s", "sea_temp_c"):
+                day[k] = old.get(k)
         days.append(day)
 
     data = {

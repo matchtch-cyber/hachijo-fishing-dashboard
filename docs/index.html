@@ -9,23 +9,20 @@
 *{box-sizing:border-box}
 body{margin:0;font-family:system-ui,-apple-system,"Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);line-height:1.55}
 main{max-width:760px;margin:auto;padding:18px 14px 40px}
-h1{text-align:center;font-size:1.35rem;margin:6px 0 18px;letter-spacing:.02em}
-h2{font-size:1.25rem;margin:26px 2px 10px}
+h1{text-align:center;font-size:1.35rem;margin:6px 0 18px}
+h2{font-size:1.25rem;margin:28px 2px 10px}
 h3{margin:.2em 0 .4em}
 .card{background:var(--card);border:1px solid #123453;border-radius:18px;padding:18px 16px;margin:12px 0}
-.mut{color:var(--mut)} .small{font-size:.88em}
+.mut{color:var(--mut)} .small{font-size:.88em} .orange{color:var(--orange)} .teal{color:var(--teal)}
 #days{display:flex;flex-wrap:wrap;gap:8px}
 .daychip{background:var(--chip);color:var(--mut);border:0;border-radius:12px;padding:8px 10px;min-width:76px;flex:1 1 76px;max-width:calc(20% - 7px);cursor:pointer;font:inherit;text-align:center}
 .daychip b{display:block;color:#cfe2ef;font-size:1rem;font-weight:600;white-space:nowrap}
 .daychip span{font-size:.85rem;white-space:nowrap}
-.daychip.on{background:#16405f}
-.daychip.on b{color:#fff;font-weight:800}
-.daychip.on span{color:#d7e8f3}
+.daychip.on{background:#16405f}.daychip.on b{color:#fff;font-weight:800}.daychip.on span{color:#d7e8f3}
 @media(max-width:430px){.daychip{max-width:calc(33.333% - 6px)}}
 .bigdate{font-size:1.9rem;font-weight:800;line-height:1.25}
 .bigdate .age{font-size:1rem;font-weight:500;color:var(--mut);margin-left:.4em;white-space:nowrap}
-.wx{font-size:1.1rem;margin-top:6px}
-.wx2{color:var(--mut);margin-top:4px}
+.wx{font-size:1.1rem;margin-top:6px}.wx2{color:var(--mut);margin-top:4px}
 #ports{display:flex;gap:10px;flex-wrap:wrap;margin:16px 0 4px}
 .port{background:#123453;color:#cfe2ef;border:0;border-radius:999px;padding:9px 22px;font:inherit;font-weight:700;cursor:pointer}
 .port.on{background:var(--teal);color:#06302b}
@@ -38,132 +35,202 @@ svg{width:100%;height:auto;display:block}
 .target .time{font-size:1.65rem;font-weight:800;margin:4px 0}
 .target .time span{font-size:.95rem;font-weight:500;color:var(--mut);margin-left:.4em}
 .dots{position:absolute;top:20px;right:18px}
-.dots i{display:inline-block;width:11px;height:11px;border-radius:50%;background:var(--orange);margin-left:5px}
-.dots i:last-child{background:#1d4a6b}
+.dots i{display:inline-block;width:11px;height:11px;border-radius:50%;background:#1d4a6b;margin-left:5px}
+.dots i.on{background:var(--orange)}
 table{width:100%;border-collapse:collapse;font-size:.94em}
 th,td{border-bottom:1px solid #1a4266;padding:8px 6px;text-align:left;vertical-align:top}
 th{color:var(--mut);font-weight:600}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-.spot{background:var(--card2);border-radius:14px;padding:14px}
-.bar{height:10px;background:#123453;border-radius:5px;position:relative;margin:4px 0 14px}
-.bar i{position:absolute;top:0;bottom:0;background:var(--teal);border-radius:5px}
 a{color:var(--teal)}
-ul{margin:.4em 0;padding-left:1.2em}
-li{margin:.35em 0}
+ul{margin:.4em 0;padding-left:1.2em}li{margin:.35em 0}
 footer{color:var(--mut);font-size:.88em;margin-top:26px}
+.maincard{border:1.5px solid var(--orange)}
+.distbar{display:flex;height:44px;border-radius:10px;overflow:hidden;background:#061a2c;margin:12px 0 4px}
+.distbar div{display:flex;align-items:center;justify-content:center;font-weight:800;color:#10222f}
+.distbar .d1{width:30%}.distbar .d2{width:30%;background:var(--orange)}.distbar .d3{width:20%;background:var(--teal)}.distbar .d4{width:20%}
+.distscale{display:flex;justify-content:space-between;color:var(--mut);font-size:.85em}
+.step{display:flex;gap:14px;align-items:flex-start}
+.step .num{flex:0 0 40px;width:40px;height:40px;border-radius:50%;background:#061a2c;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:1.1rem}
+.step .ttl{font-weight:800;font-size:1.05rem}
+.bar{height:12px;background:#123453;border-radius:6px;position:relative;margin:6px 0 16px}
+.bar i{position:absolute;top:0;bottom:0;background:var(--teal);border-radius:6px}
+.bar i.orange{background:var(--orange)}
+.barlabels{display:flex;justify-content:space-between;color:var(--mut);font-size:.82em;margin-top:-12px;margin-bottom:12px}
+.fishchips{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.fishchip{background:var(--chip);border-radius:999px;padding:6px 14px;font-weight:700}
+.fishchip span{color:var(--teal)}
+details{margin-top:12px}summary{cursor:pointer;font-weight:700;padding:8px 0}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px}
+.metric{background:var(--card2);border-radius:14px;padding:14px}
+.metric .v{font-size:1.4rem;font-weight:800}
+.warn{border:1.5px solid var(--orange);color:#ffd9bd}
+.rankbar{height:10px;background:#123453;border-radius:5px;position:relative;min-width:90px}
+.rankbar i{position:absolute;top:0;bottom:0;left:0;background:var(--teal);border-radius:5px}
+.daylist button{display:flex;justify-content:space-between;width:100%;background:var(--card);color:var(--ink);border:1px solid #123453;border-radius:14px;padding:12px 14px;margin:8px 0;font:inherit;cursor:pointer;text-align:left}
+.daylist button.on{border-color:var(--teal)}
 </style>
 </head>
 <body>
 <main>
 <h1>八丈島釣りダッシュボード</h1>
 <div id="days"></div>
-
 <section class="card" id="daycard"></section>
 
 <h2>狙い目</h2>
 <div id="targets"></div>
+<p class="mut small">●は満潮と重なる度合い（2個＝窓の中に満潮、1個＝満潮に近い）。マズメは日の出・日の入りの前後1時間が基本で、シマアジは夕マズメ〜夜を最優先に日没1時間前〜2時間後まで広げています。潮が動く時間帯と重なるとなお良く、大潮・中潮で活性が上がりやすいです。風裏の港を選ぶこと。</p>
 
-<h2>釣れている魚（陸っぱりのみ）</h2>
+<h2>カゴ釣りの釣り方 <span class="mut small">シマアジ・オキアジ狙いの基本</span></h2>
+<p>本命は<b>カゴ釣り（1本針）</b>です。棚は下の「棚の目安」で決め、潮目や潮の流れに仕掛けを乗せて狙います。</p>
+<section class="card maincard">
+<h3>カゴ釣り <span class="orange small">本命</span></h3>
+<p class="mut" style="margin:0">ウキ＋カゴ＋ハリス1〜2本＋付けエサ。沖の回遊魚や中〜大型を、棚を決めて狙う釣りです。シマアジ・オキアジ狙いはこちら。</p>
+</section>
 <section class="card">
-<p class="mut small" id="catchnote" style="margin-top:0"></p>
-<div id="catch"></div>
+<h3>カゴサビキ <span class="mut small">飛ばしサビキ</span></h3>
+<p class="mut" style="margin:0">複数のサビキ針で小型回遊魚を数釣る釣り。八丈島ではムロアジ（泳がせのエサ）確保が主な用途で、シマアジ・オキアジ狙いには針もハリスも細すぎます。</p>
 </section>
 
-<h2>カゴ釣りの釣り方</h2>
+<h3 style="margin-top:20px">投げる距離</h3>
+<p>遠投用カゴを使いますが、最大飛距離を競う釣りではありません。大事なのは潮目や潮の流れに仕掛けを乗せる距離です。</p>
 <section class="card">
+<div class="distbar"><div class="d1"></div><div class="d2">基本 30〜60m</div><div class="d3">60〜80m</div><div class="d4"></div></div>
+<div class="distscale"><span>堤防 0m</span><span>30m</span><span>60m</span><span>80m</span><span>100m</span></div>
 <ul>
-<li>本命は<b>カゴ釣り1本針</b>。カゴサビキはムロアジ確保用と割り切る。</li>
-<li>距離は基本<b>30〜60m</b>、潮が沖を流れる時は60〜80m。飛ばしすぎるとコマセと付けエサの同調が崩れる。</li>
-<li>手順：①カゴにアミエビ＋オキアミ、針にオキアミ ②潮上へ投げて流れに乗せる ③なじんだら竿を軽くあおってコマセを出す ④約1分流してエサの残りを確認し手返し良く繰り返す ⑤ハリスは短めで付けエサをコマセの中に入れる。</li>
-<li>道具：磯竿約5m、<b>両軸受リール</b>（地元の人はほとんど両軸受リール）、道糸5〜8号、ハリスはシマアジ・オキアジなど引きの強い魚では5〜6号から、中通しウキ、遠投カゴ。</li>
+<li>基本は<b>30〜60m</b>ほど投げて、潮上から流します。</li>
+<li>潮が沖を流れている、魚が遠いときは<b>60〜80m</b>まで伸ばします。</li>
+<li>地元の上手い人は100m超えもいますが、飛ばしすぎるとコマセと付けエサの同調が崩れ、手返しも落ちます。</li>
 </ul>
 </section>
 
-<h2>棚の目安（付けエサの深さ）</h2>
+<h3 style="margin-top:20px">手順</h3>
+<section class="card step"><div class="num">1</div><div><div class="ttl">エサを詰める</div><div class="mut">カゴにアミエビ＋オキアミ、針にオキアミを付けます。</div></div></section>
+<section class="card step"><div class="num">2</div><div><div class="ttl">潮上へ投げる</div><div class="mut">潮目や潮の流れの上流側へ投げ、仕掛けを流れに乗せます。</div></div></section>
+<section class="card step"><div class="num">3</div><div><div class="ttl">コマセを出す</div><div class="mut">仕掛けがなじんだら竿を軽くあおってカゴからコマセを出します。</div></div></section>
+<section class="card step"><div class="num">4</div><div><div class="ttl">流して待つ</div><div class="mut">約1分流し、付けエサの残りを確認します。手返し良く繰り返すのがコツです。</div></div></section>
+<section class="card step"><div class="num">5</div><div><div class="ttl">同調させる</div><div class="mut">ハリスは短めにして、付けエサがコマセの中に入るようにします。</div></div></section>
+
+<h3 style="margin-top:20px">道具</h3>
 <section class="card">
-<p style="margin-top:0">オキアジ：基本4〜6m、マズメは3〜5m</p><div class="bar"><i style="left:30%;width:30%"></i></div>
-<p>シマアジ：4〜5mから、反応がなければ6〜9mまで</p><div class="bar"><i style="left:40%;width:50%"></i></div>
+<ul style="margin:0">
+<li>磯竿 約5m</li>
+<li><b>両軸受リール</b>（地元の人はほとんど両軸受リール）</li>
+<li>道糸 <b>5〜8号</b></li>
+<li>ハリスはシマアジ・オキアジなど引きの強い魚では<b>5〜6号から</b>（短め）</li>
+<li>中通しウキ、遠投カゴ</li>
+</ul>
+</section>
+
+<h2>棚の目安 <span class="mut small">付けエサが沈む深さ（ウキ下＋ハリス分）</span></h2><p>まず浅めから始めて、反応がなければ深く探るのが基本です。夕マズメ〜夜は魚が浮いてくるので浅めに戻します。</p>
+<section class="card">
+<p style="margin-top:0"><b>オキアジ</b>：基本4〜6m、マズメは3〜5m</p>
+<div class="bar"><i style="left:30%;width:30%"></i></div>
+<div class="barlabels"><span>0m</span><span>3m</span><span>6m</span><span>9m</span><span>10m</span></div>
+<p><b>シマアジ</b>：4〜5mから、反応がなければ6〜9mまで。夕マズメ〜夜は浅めを維持</p>
+<div class="bar"><i class="orange" style="left:40%;width:50%"></i></div>
+<div class="barlabels"><span>0m</span><span>3m</span><span>6m</span><span>9m</span><span>10m</span></div>
 <table>
 <tr><th>港</th><th>水深の目安</th><th>棚の始め方</th></tr>
 <tr><td>神湊</td><td>8〜25m</td><td>5〜7mから、9m前後まで探る</td></tr>
 <tr><td>底土</td><td>5〜20m</td><td>5〜6mから、9mまで。夕マズメは浅めに戻す</td></tr>
-<tr><td>藍ヶ江</td><td>情報に幅あり</td><td>浅め4〜5mから様子を見る</td></tr>
+<tr><td>藍ヶ江</td><td>情報に幅あり</td><td>浅め3〜5mから様子を見る</td></tr>
 <tr><td>八重根</td><td>岸壁際10〜14m</td><td>竿一本（約5m）まで。深いと根に潜られる</td></tr>
 </table>
-<p class="mut small">調整は50cm〜1m刻み。付けエサが残って戻るなら深く、取られるなら浅く。</p>
+<p class="mut small">調整は50cm〜1m刻み。付けエサが残って戻るなら深く、取られるなら浅く。神湊・底土などは立入可能範囲を現地の表示と島内釣具店の案内で確認してください。</p>
 </section>
 
-<h2>釣り場ガイド</h2>
-<div class="grid">
-<div class="spot"><h3>神湊港</h3><p>島北東部。軍艦堤防は潮通し抜群で大型実績多数だが高さ5〜6m、立入禁止表示あり。港内側タンク下は荒天でも比較的穏やか。カゴでシマアジ・オキアジ。</p></div>
-<div class="spot"><h3>底土港</h3><p>島東側、定期船の港。シマアジの狙い目。堤防先端・潮通しの良い場所。船の発着と作業車両を優先し、立入表示に従う。</p></div>
-<div class="spot"><h3>藍ヶ江港</h3><p>島南東部。ふかせ・泳がせの実績あり（ヒレナガカンパチ等）。風裏になる風向きで候補に。</p></div>
-<div class="spot"><h3>八重根港</h3><p>島西側。シマアジカゴ釣りの実績港。海底が複雑で根掛かり・根潜りに注意。波が高い日は釣りをしない。</p></div>
-</div>
-<p class="mut small">いずれも漁港・港湾施設です。現地の看板・ロープ・区画表示と島内釣具店の案内が最終判断です。ライフジャケット着用。</p>
+<h2>釣れている魚</h2>
+<section class="card">
+<p class="mut small" id="catchnote" style="margin-top:0"></p>
+<div class="fishchips" id="fishchips"></div>
+<div id="catch"></div>
+<h3 style="margin-top:18px">魚種ごとの傾向</h3>
+<div id="catchtrend"></div>
+<details><summary>過去の報告をもっと見る</summary><div id="catchpast"></div></details>
+</section>
+
+<h2>風と風裏</h2>
+<section class="card">
+<div id="windsummary"></div>
+<div id="windhourly"></div>
+<h3 style="margin-top:18px">風裏の港ランキング</h3>
+<div id="windrank"></div>
+<p class="mut small">港の向き（神湊45°・底土90°・藍ヶ江135°・八重根270°）と風向から算出した目安です。実際の波・うねりと現地の状況を優先してください。</p>
+</section>
+
+<h2>釣り場ガイド <span class="mut small">神湊・底土・藍ヶ江・八重根の4港</span></h2><p>風裏度は選択中の日の主風向から出した目安です。棚はカゴ釣りの付けエサ深さの目安で、詳しくは上の「棚の目安」も見てください。</p>
+<div id="spots"></div>
+<p class="mut small">いずれも漁港・港湾施設です。現地の看板・ロープ・区画表示と島内釣具店の案内が最終判断です。立入禁止の場所には入らないでください。ライフジャケット着用。</p>
+
+<h2>海と空</h2>
+<section class="card">
+<div class="grid" id="sea"></div>
+<div id="seawarn"></div>
+</section>
+
+<h2>潮汐（検潮所）</h2>
+<section class="card" id="tidestations"></section>
+
+<h2>この先16日</h2>
+<div class="daylist" id="daylist"></div>
 
 <footer>
 <p id="gen"></p>
-<p>データ出典：気象庁 潮位表 / Open-Meteo（天気・波）。予報は変わります。出発前に最新情報を確認してください。底土・藍ヶ江は検潮所がないため神湊検潮所の推算値で代用しています。実際の満干潮時刻は数分程度ずれることがあります。</p>
+<p>出典：気象庁 潮位表（神湊・八重根検潮所）、Open-Meteo（天気・風・日の出入り）、Open-Meteo Marine（波・水温）。釣果はX・釣具店・動画など公開情報の確認結果で、各報告に出典リンクを付けています。</p>
+<p>マズメの定義：日の出・日の入りの前後1時間（シマアジの夕〜夜は日没1時間前〜2時間後）。底土・藍ヶ江は検潮所がないため神湊検潮所の推算値で代用しており、実際の満干潮時刻は数分程度ずれることがあります。</p>
+<p>このページは毎朝5時ごろ自動更新されます。予報は変わります。出発前に気象庁などの最新情報と現地の表示を確認してください。釣行は自己責任で、天候・波が高い日は無理をしないでください。</p>
 </footer>
 </main>
 <script>
 const PORTS={kaminato:"神湊",sokodo:"底土",aigae:"藍ヶ江",yaene:"八重根"};
+const PORT_DIR={kaminato:45,sokodo:90,aigae:135,yaene:270};
 const TRIP=["2027-01-08","2027-01-09","2027-01-10"];
-let DATA=null,port="kaminato",dayIdx=0;
+let DATA=null,CATCH=null,port="kaminato",dayIdx=0;
 const $=id=>document.getElementById(id);
 const WD="日月火水木金土";
 function dObj(s){const[y,m,d]=s.split("-").map(Number);return new Date(y,m-1,d)}
 function moonAge(s){const ref=Date.UTC(2000,0,6,18,14);const[y,m,d]=s.split("-").map(Number);
   const t=Date.UTC(y,m-1,d,3,0);return ((t-ref)/86400000)%29.53058867}
 function tideName(age){
-  if(age>=28.5||age<2.5||(age>=14&&age<17.5))return"大潮";
-  if((age>=6.5&&age<9.5)||(age>=21.5&&age<24.5))return"小潮";
-  if((age>=9.5&&age<10.5)||(age>=24.5&&age<25.5))return"長潮";
-  if((age>=10.5&&age<11.5)||(age>=25.5&&age<26.5))return"若潮";
-  return"中潮"}
-function wxLabel(c){if(c==null)return"—";if(c===0)return"晴れ";if(c<=2)return"晴れ時々曇り";if(c===3)return"曇り";
+  if(age<3||(age>=13&&age<17)||age>=28.5)return"大潮";
+  if(age<7||(age>=11&&age<13)||(age>=17&&age<21)||(age>=26&&age<28.5))return"中潮";
+  if(age<9||(age>=21&&age<24))return"小潮";
+  if(age<10||(age>=24&&age<25))return"長潮";
+  return"若潮"}
+function wxLabel(c){if(c==null)return"—";if(c===0)return"快晴";if(c<=2)return"晴れ時々くもり";if(c===3)return"くもり";
   if(c===45||c===48)return"霧";if(c>=51&&c<=57)return"霧雨";if(c>=61&&c<=67)return"雨";
-  if(c>=71&&c<=77)return"雪";if(c>=80&&c<=82)return"にわか雨";if(c>=85)return"雪";if(c>=95)return"雷雨";return"—"}
+  if(c>=71&&c<=77)return"雪";if(c>=80&&c<=82)return"にわか雨";if(c>=85&&c<95)return"雪";if(c>=95)return"雷雨";return"—"}
 function windDir(deg){if(deg==null)return"";return["北","北北東","北東","東北東","東","東南東","南東","南南東","南","南南西","南西","西南西","西","西北西","北西","北北西"][Math.round(deg/22.5)%16]}
 function toMin(t){const[h,m]=t.split(":").map(Number);return h*60+m}
 function fmtMin(m){m=((m%1440)+1440)%1440;return Math.floor(m/60)+":"+String(m%60).padStart(2,"0")}
 function fmtEv(ev){return ev&&ev.length?ev.map(e=>e.time+"（"+e.level_cm+"cm）").join("・"):"—"}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
 
 function chartSVG(day,t){
   const W=680,H=250,L=8,R=8,T=34,B=30;
   const v=t.hourly_cm,vals=v.filter(n=>n!=null);
   const mn=Math.min(...vals)-12,mx=Math.max(...vals)+12;
   const px=h=>L+h/24*(W-L-R), py=n=>T+(mx-n)/(mx-mn)*(H-T-B);
-  // smooth path (Catmull-Rom)
-  const pts=v.map((n,h)=>[px(h),py(n)]);
-  pts.push([px(24),py(v[23])]);
+  const pts=v.map((n,h)=>[px(h),py(n)]);pts.push([px(24),py(v[23])]);
   let d=`M${pts[0][0]},${pts[0][1]}`;
   for(let i=0;i<pts.length-1;i++){
     const p0=pts[Math.max(0,i-1)],p1=pts[i],p2=pts[i+1],p3=pts[Math.min(pts.length-1,i+2)];
     d+=`C${p1[0]+(p2[0]-p0[0])/6},${p1[1]+(p2[1]-p0[1])/6} ${p2[0]-(p3[0]-p1[0])/6},${p2[1]-(p3[1]-p1[1])/6} ${p2[0]},${p2[1]}`;
   }
   const w=day.weather;let bands="",sun="";
-  if(w){
-    for(const[tm,lab]of[[w.sunrise,"日の出"],[w.sunset,"日没"]]){
-      const h=toMin(tm)/60;
-      bands+=`<rect x="${px(h-1)}" y="${T-6}" width="${px(h+1)-px(h-1)}" height="${H-T-B+6}" fill="rgba(255,122,45,.28)"/>`;
-      sun+=`<line x1="${px(h)}" y1="${T-6}" x2="${px(h)}" y2="${H-B}" stroke="#ff8a3d" stroke-dasharray="4 4"/>
-        <text x="${Math.min(Math.max(px(h),52),W-52)}" y="${T-14}" fill="#ff8a3d" font-size="15" text-anchor="middle">${lab} ${tm}</text>`;
-    }
+  if(w)for(const[tm,lab]of[[w.sunrise,"日の出"],[w.sunset,"日没"]]){
+    const h=toMin(tm)/60;
+    bands+=`<rect x="${px(h-1)}" y="${T-6}" width="${px(h+1)-px(h-1)}" height="${H-T-B+6}" fill="rgba(255,122,45,.28)"/>`;
+    sun+=`<line x1="${px(h)}" y1="${T-6}" x2="${px(h)}" y2="${H-B}" stroke="#ff8a3d" stroke-dasharray="4 4"/>
+      <text x="${Math.min(Math.max(px(h),52),W-52)}" y="${T-14}" fill="#ff8a3d" font-size="15" text-anchor="middle">${lab} ${tm}</text>`;
   }
-  let marks="";
-  const interp=h=>{const i=Math.min(22,Math.floor(h)),f=h-i;return v[i]*(1-f)+v[i+1]*f};
-  for(const[ev,lab,above]of[[t.high,"満",true],[t.low,"干",false]]){
+  let marks="";const interp=h=>{const i=Math.min(22,Math.floor(h)),f=h-i;return v[i]*(1-f)+v[i+1]*f};
+  for(const[ev,lab,above]of[[t.high,"満",true],[t.low,"干",false]])
     for(const e of ev||[]){
-      const h=toMin(e.time)/60,x=px(h),y=py(interp(h));
-      const tx=Math.min(Math.max(x,44),W-44);
+      const h=toMin(e.time)/60,x=px(h),y=py(interp(h)),tx=Math.min(Math.max(x,44),W-44);
       marks+=`<circle cx="${x}" cy="${y}" r="5" fill="${above?"#fff":"#9db8cc"}"/>
         <text x="${tx}" y="${above?y-12:y+24}" fill="#e8f2f9" font-size="15" text-anchor="middle">${lab} ${e.time}</text>`;
     }
-  }
-  let axis="";
-  for(const h of[0,6,12,18,24])
+  let axis="";for(const h of[0,6,12,18,24])
     axis+=`<text x="${Math.min(Math.max(px(h),16),W-22)}" y="${H-6}" fill="#9db8cc" font-size="14" text-anchor="middle">${h}時</text>`;
   return `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="潮見グラフ">${bands}
     <path d="${d} L${px(24)},${H-B} L${px(0)},${H-B} Z" fill="rgba(47,224,200,.16)"/>
@@ -171,40 +238,142 @@ function chartSVG(day,t){
     ${sun}${marks}${axis}</svg>`;
 }
 
-function targetCard(title,startMin,endMin,sub,day,t){
+function targetCard(title,startMin,endMin,sub,t){
   const highs=(t&&t.high)||[];
   const inWin=highs.find(e=>{const m=toMin(e.time);return m>=startMin&&m<=endMin});
-  const near=highs.find(e=>{const m=toMin(e.time);return Math.abs(m-startMin)<=60||Math.abs(m-endMin)<=60});
-  const note=inWin?`満潮 ${inWin.time} と重なる本命の窓`
-    :near?`満潮 ${near.time} に近い窓`:"満潮とは重ならない窓";
-  return `<section class="card target"><div class="dots"><i></i><i></i></div>
+  const before=highs.find(e=>{const m=toMin(e.time);return m<startMin&&startMin-m<=60});
+  const after=highs.find(e=>{const m=toMin(e.time);return m>endMin&&m-endMin<=60});
+  const dots=(inWin||before||after)?2:1;
+  const note=inWin?`満潮 ${inWin.time} が窓の中`:before?`満潮 ${before.time} の直後`:after?`満潮 ${after.time} に向けて上げ潮`:"満潮とは重ならない窓";
+  return `<section class="card target"><div class="dots"><i class="${dots>=1?"on":""}"></i><i class="${dots>=2?"on":""}"></i></div>
     <div class="ttl">${title}</div>
     <div class="time">${fmtMin(startMin)}〜${fmtMin(endMin)}<span>${sub}</span></div>
     <div class="mut">${note}</div></section>`;
 }
 
+function leeScore(portKey,windDeg){
+  if(windDeg==null)return null;
+  let diff=Math.abs(((PORT_DIR[portKey]-windDeg)%360+360)%360);if(diff>180)diff=360-diff;
+  return Math.round(diff/180*100);
+}
+
+const SPOTS=[
+ {key:"kaminato",name:"神湊港",desc:"島北東部。軍艦堤防は潮通し抜群で大型実績多数だが高さ5〜6m、立入禁止表示あり。港内側タンク下は荒天でも比較的穏やか。",depth:"8〜25m",shelf:"5〜7mから、9m前後まで",fish:"シマアジ・オキアジ・フエダイ等",compat:"カゴ釣り・フカセ・夜釣り",note:"軍艦堤防など立入禁止表示のある場所には入らない。港内側の可否も現地表示と釣具店案内で確認。"},
+ {key:"sokodo",name:"底土港",desc:"島東側、定期船の港。シマアジの狙い目。堤防先端・潮通しの良い場所が中心。",depth:"5〜20m",shelf:"5〜6mから、9mまで。夕マズメは浅め",fish:"シマアジ・オキアジ等",compat:"カゴ釣り",note:"船の発着と作業車両を優先し、立入表示に従う。"},
+ {key:"aigae",name:"藍ヶ江港",desc:"島南東部。フカセ・泳がせの実績あり（ヒレナガカンパチ等）。北東強風時の風裏候補。",depth:"情報に幅あり",shelf:"浅め3〜5mから様子を見る",fish:"ヒレナガカンパチ・メジナ等",compat:"フカセ・泳がせ・カゴ釣り",note:"港湾作業と立入表示を優先。"},
+ {key:"yaene",name:"八重根港",desc:"島西側。シマアジカゴ釣りの実績港。海底が複雑で根掛かり・根潜りに注意。",depth:"岸壁際10〜14m",shelf:"竿一本（約5m）まで",fish:"シマアジ・カンパチ等",compat:"カゴ釣り",note:"波が高い日は釣りをしない。西風・うねりに注意。"},
+];
+
+function drawSpots(day){
+  const w=day.weather;
+  $("spots").innerHTML=SPOTS.map(s=>{
+    const lee=w?leeScore(s.key,w.wind_dir_deg):null;
+    return `<section class="card"><h3>${s.name}</h3><p>${s.desc}</p>
+    <table>
+    <tr><th>風裏度（選択日）</th><td>${lee==null?"—":lee+" / 100"}</td></tr>
+    <tr><th>水深</th><td>${s.depth}</td></tr>
+    <tr><th>棚の目安</th><td>${s.shelf}</td></tr>
+    <tr><th>狙える魚</th><td>${s.fish}</td></tr>
+    <tr><th>相性</th><td>${s.compat}</td></tr>
+    <tr><th>注意</th><td>${s.note}</td></tr>
+    </table>
+    <p class="mut small">出典：公開釣り場情報・釣果報告（釣れている魚の出典参照）</p></section>`;
+  }).join("");
+}
+
 function draw(){
   document.querySelectorAll(".daychip").forEach((b,i)=>b.classList.toggle("on",i===dayIdx));
+  document.querySelectorAll("#daylist button").forEach((b,i)=>b.classList.toggle("on",i===dayIdx));
   const day=DATA.days[dayIdx],t=day.tide[port],w=day.weather,dt=dObj(day.date);
   const age=moonAge(day.date);
   const wx=w?`<div class="wx">${wxLabel(w.weather_code)} ${w.temp_max}℃ / ${w.temp_min}℃</div>
     <div class="wx2">風 ${windDir(w.wind_dir_deg)} 最大${w.wind_max_ms}m/s${w.wind_gust_ms!=null?"（突風"+w.wind_gust_ms+"m/s）":""}・波 ${day.wave_max_m!=null?"最大"+Number(day.wave_max_m).toFixed(1)+"m":"予報範囲外"}・降水確率${w.precip_prob}%</div>`
     :`<div class="wx mut">天気データなし</div>`;
+  const subst=(port==="sokodo"||port==="aigae")?`<p class="mut small">${PORTS[port]}は検潮所がないため神湊検潮所の推算値で代用しています。実際の満干潮時刻は数分程度ずれることがあります。</p>`:"";
   $("daycard").innerHTML=`
     <div class="bigdate">${dt.getMonth()+1}/${dt.getDate()}（${WD[dt.getDay()]}）${tideName(age)}<span class="age">月齢 ${age.toFixed(1)}</span></div>
     ${wx}
     <div id="ports">${Object.entries(PORTS).map(([k,v])=>`<button class="port${k===port?" on":""}" data-p="${k}">${v}</button>`).join("")}</div>
+    ${subst}
     <div class="legend">橙の帯＝マズメ</div>
     ${t?chartSVG(day,t):'<p class="mut">潮汐データなし</p>'}
     ${t?`<div class="tiderow"><div>満潮 ${fmtEv(t.high)}</div><div>干潮 ${fmtEv(t.low)}</div></div>`:""}`;
   document.querySelectorAll(".port").forEach(b=>b.onclick=()=>{port=b.dataset.p;draw()});
+
   if(w){
     const sr=toMin(w.sunrise),ss=toMin(w.sunset);
     $("targets").innerHTML=
-      targetCard("オキアジ 朝",sr-60,sr+60,"朝マズメ",day,t)+
-      targetCard("オキアジ 夕",ss-60,ss+60,"夕マズメ",day,t)+
-      targetCard("シマアジ 夕〜夜",ss-60,ss+180,"夕マズメ〜夜を最優先",day,t);
+      targetCard("オキアジ 朝",sr-60,sr+60,"朝マズメ",t)+
+      targetCard("オキアジ 夕",ss-60,ss+60,"夕マズメ",t)+
+      targetCard("シマアジ 最優先",ss-60,ss+120,"夕マズメ〜夜",t)+
+      '<p class="mut small">夕マズメ〜夜が本命。朝はオキアジ中心に</p>';
   }else $("targets").innerHTML='<section class="card mut">日の出・日の入りデータなし</section>';
+
+  // 風と風裏
+  if(w){
+    $("windsummary").innerHTML=`<p style="margin-top:0"><b>${dt.getMonth()+1}/${dt.getDate()}（${WD[dt.getDay()]}）</b>　風 ${windDir(w.wind_dir_deg)} 最大${w.wind_max_ms}m/s（突風${w.wind_gust_ms??"—"}m/s）</p>`;
+    const rows=(w.hourly||[]).filter(h=>h.hour%3===0);
+    $("windhourly").innerHTML=rows.length?`<table><tr><th>時刻</th><th>天気</th><th>風</th><th>突風</th><th>降水確率</th></tr>`+
+      rows.map(h=>`<tr><td>${h.hour}時</td><td>${wxLabel(h.weather_code)}</td><td>${windDir(h.wind_dir_deg)} ${h.wind_ms}m/s</td><td>${h.gust_ms??"—"}m/s</td><td>${h.precip_prob??"—"}%</td></tr>`).join("")+"</table>"
+      :'<p class="mut">時間別データなし</p>';
+    const rank=Object.keys(PORTS).map(k=>({k,score:leeScore(k,w.wind_dir_deg)})).sort((a,b)=>b.score-a.score);
+    $("windrank").innerHTML=`<table><tr><th>順位</th><th>港</th><th>風裏度</th><th></th></tr>`+
+      rank.map((r,i)=>`<tr><td>${i+1}</td><td>${PORTS[r.k]}</td><td>${r.score} / 100</td><td><div class="rankbar"><i style="width:${r.score}%"></i></div></td></tr>`).join("")+"</table>";
+  }else{$("windsummary").innerHTML='<p class="mut">風データなし</p>';$("windhourly").innerHTML="";$("windrank").innerHTML="";}
+
+  drawSpots(day);
+
+  // 海と空
+  const m=(label,val,unit)=>`<div class="metric"><div class="mut small">${label}</div><div class="v">${val==null?"予報範囲外":val+unit}</div></div>`;
+  $("sea").innerHTML=
+    m("波高（最大）",day.wave_max_m!=null?Number(day.wave_max_m).toFixed(1):null,"m")+
+    m("波向き・周期",day.wave_dir_deg!=null?windDir(day.wave_dir_deg)+"・"+Number(day.wave_period_s).toFixed(1)+"秒":null,"")+
+    m("日の出",w?w.sunrise:null,"")+m("日没",w?w.sunset:null,"")+
+    m("海面水温",day.sea_temp_c,"℃")+
+    m("最高 / 最低",w?`${w.temp_max}℃ / ${w.temp_min}℃`:null,"")+m("突風（最大）",w?w.wind_gust_ms:null," m/s")+
+    m("降水確率",w?w.precip_prob:null,"%");
+  $("seawarn").innerHTML=(day.wave_max_m!=null&&day.wave_max_m>=2.5)
+    ?`<p class="card warn" style="margin-bottom:0">波が高い予報です（最大${Number(day.wave_max_m).toFixed(1)}m）。堤防・磯は危険なため、無理をせず風裏の港内側など安全な場所を選び、現地の表示に従ってください。</p>`:"";
+
+  // 潮汐（検潮所）
+  $("tidestations").innerHTML=["kaminato","yaene"].map(k=>{
+    const tt=day.tide[k];
+    return `<h3>${PORTS[k]}検潮所</h3>${tt?`<div class="tiderow"><div>満潮 ${fmtEv(tt.high)}</div><div>干潮 ${fmtEv(tt.low)}</div></div>`:'<p class="mut">データなし</p>'}`;
+  }).join("")+`<p class="mut small">底土・藍ヶ江は検潮所がないため神湊検潮所の推算値で代用しています。</p>`;
+}
+
+function catchTable(reports){
+  if(!reports.length)return '<p class="mut">報告なし</p>';
+  return "<table><tr><th>日付</th><th>魚</th><th>釣り方・場所</th><th>出典</th></tr>"+
+    reports.map(r=>`<tr><td>${esc(r.date.slice(5).replace("-","/"))}${r.date_note?`<div class="mut small">${esc(r.date_note)}</div>`:""}</td>
+      <td>${esc(r.fish.join("・"))}${r.note?`<div class="mut small">${esc(r.note)}</div>`:""}</td>
+      <td>${esc(r.method)}／${esc(r.place)}</td>
+      <td>${r.source_url?`<a href="${esc(r.source_url)}" target="_blank" rel="noopener">${esc(r.source)}</a>`:esc(r.source)}</td></tr>`).join("")+"</table>";
+}
+
+function drawCatch(){
+  const reports=CATCH.reports||[];
+  $("catchnote").textContent="確認日時 "+CATCH.updated_at+"（陸っぱりのみ・船釣り除外）";
+  const now=new Date();const ageDays=r=>(now-dObj(r.date))/86400000;
+  const counts={};
+  reports.filter(r=>ageDays(r)<=21).forEach(r=>r.fish.forEach(f=>counts[f]=(counts[f]||0)+1));
+  $("fishchips").innerHTML=Object.entries(counts).sort((a,b)=>b[1]-a[1]).slice(0,8)
+    .map(([f,n])=>`<span class="fishchip">${esc(f)}${n>1?` <span>×${n}</span>`:""}</span>`).join("");
+  const recent=reports.filter(r=>ageDays(r)<=45).slice(0,14);
+  const past=reports.filter(r=>!recent.includes(r));
+  $("catch").innerHTML=catchTable(recent);
+  document.querySelector("details summary").textContent=`それ以前の釣果報告（${past.length}件）`;
+  $("catchpast").innerHTML=catchTable(past);
+  const trend={};
+  reports.filter(r=>!(r.date_note||"").includes("動画公開")).forEach(r=>r.fish.forEach(f=>{
+    trend[f]=trend[f]||{n:0,dates:[],methods:new Set(),places:new Set()};
+    trend[f].n++;trend[f].dates.push(r.date);trend[f].methods.add(r.method);trend[f].places.add(r.place);
+  }));
+  $("catchtrend").innerHTML="<table><tr><th>魚種</th><th>件数</th><th>期間</th><th>主な釣り方・場所</th></tr>"+
+    Object.entries(trend).sort((a,b)=>b[1].n-a[1].n).map(([f,v])=>{
+      const ds=v.dates.slice().sort();
+      return `<tr><td>${esc(f)}</td><td>${v.n}件</td><td>${esc(ds[0])}〜${esc(ds[ds.length-1])}</td><td>${esc([...v.methods].slice(0,3).join("・"))}／${esc([...v.places].slice(0,3).join("・"))}</td></tr>`;
+    }).join("")+"</table>";
 }
 
 async function init(){
@@ -214,12 +383,17 @@ async function init(){
     const dt=dObj(d.date),tn=tideName(moonAge(d.date));
     return `<button class="daychip" data-i="${i}"><b>${dt.getMonth()+1}/${dt.getDate()}(${WD[dt.getDay()]})</b><span>${tn}${TRIP.includes(d.date)?"・遠征":""}</span></button>`;
   }).join("");
-  document.querySelectorAll(".daychip").forEach(b=>b.onclick=()=>{dayIdx=+b.dataset.i;draw()});
+  $("daylist").innerHTML=DATA.days.map((d,i)=>{
+    const dt=dObj(d.date),tn=tideName(moonAge(d.date)),w=d.weather;
+    return `<button data-i="${i}"><span><b>${dt.getMonth()+1}/${dt.getDate()}（${WD[dt.getDay()]}）${tn}</b>${TRIP.includes(d.date)?"・遠征":""}</span>
+      <span class="mut">${w?wxLabel(w.weather_code)+" "+w.temp_max+"℃":"—"}・波${d.wave_max_m!=null?Number(d.wave_max_m).toFixed(1)+"m":"範囲外"}</span></button>`;
+  }).join("");
+  const select=i=>{dayIdx=i;draw();window.scrollTo({top:0,behavior:"smooth"})};
+  document.querySelectorAll(".daychip").forEach(b=>b.onclick=()=>select(+b.dataset.i));
+  document.querySelectorAll("#daylist button").forEach(b=>b.onclick=()=>select(+b.dataset.i));
   draw();
-  const cj=await(await fetch("catch.json")).json();
-  $("catchnote").textContent="最終更新 "+cj.updated_at+"（手動更新・船釣り除外）";
-  $("catch").innerHTML="<table><tr><th>日付</th><th>魚</th><th>釣り方・場所</th><th>出典</th></tr>"+
-    cj.reports.map(r=>`<tr><td>${r.date.slice(5).replace("-","/")}</td><td>${r.fish.join("・")}</td><td>${r.method}／${r.place}</td><td>${r.source_url?`<a href="${r.source_url}">${r.source}</a>`:r.source}</td></tr>`).join("")+"</table>";
+  CATCH=await(await fetch("catch.json")).json();
+  drawCatch();
 }
 init();
 </script>
