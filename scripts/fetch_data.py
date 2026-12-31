@@ -8,6 +8,7 @@
 import json
 import os
 import sys
+import time
 import urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -27,12 +28,17 @@ def fetch(url, timeout=30):
                if os.environ.get(f"{scheme}_proxy")}
     opener = urllib.request.build_opener(urllib.request.ProxyHandler(proxies)) if proxies else urllib.request.build_opener()
     last = None
-    for _ in range(3):
+    for attempt, wait in enumerate((0, 10, 30, 60)):
+        if wait:
+            time.sleep(wait)
         try:
             with opener.open(req, timeout=timeout) as r:
                 return r.read().decode("utf-8", "replace")
         except Exception as e:
             last = e
+            # 429以外は従来どおり最大3回で打ち切る
+            if "429" not in str(e) and attempt >= 2:
+                break
     raise last
 
 
